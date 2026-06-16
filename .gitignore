@@ -1,0 +1,62 @@
+node_modules/
+.next/
+.env
+*.log
+.env.local
+.env.production
+.env.staging
+public/uploads/*
+!public/uploads/.gitkeep
+.turbo/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+.DS_Store
+Thumbs.db
+
+# Flutter/Dart
+**/android/
+**/ios/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/pubspec.lock
+**/*.g.dart
+**/*.freezed.dart
+**/*.mocks.dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Melos
+**/melos_tooling/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Keys & secrets
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!apps/**/pubspec.yaml
+!apps/**/pubspec_overrides.yaml
+!apps/**/analysis_options.yaml
+!apps/**/melos.yaml
+skills/
+skywave/
+.stitch_admin_management_dashboard/
+stitch_admin_management_dashboard.zip
+ios-builder/
+.opencode/
+.kilo/

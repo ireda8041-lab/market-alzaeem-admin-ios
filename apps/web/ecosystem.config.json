@@ -1,0 +1,57 @@
+{
+  "apps": [
+    {
+      "name": "market-alzaeem",
+      "script": "server.js",
+      "cwd": "/var/www/market-alzaeem/apps/web",
+      "instances": 2,
+      "exec_mode": "cluster",
+      "env": {
+        "NODE_ENV": "production",
+        "PORT": 3000
+      },
+      "watch": false,
+      "max_memory_restart": "1G",
+      "error_file": "/var/log/pm2/market-alzaeem-error.log",
+      "out_file": "/var/log/pm2/market-alzaeem-out.log",
+      "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
+      "merge_logs": true,
+      "instance_var": "INSTANCE_ID",
+      "kill_timeout": 10000,
+      "listen_timeout": 8000,
+      "health_check_url": "/api/products?page=1&limit=1",
+      "health_check_interval": 30000,
+      "autorestart": true,
+      "stop_exit_codes": [0],
+      "exp_backoff_restart_delay": 100
+    },
+    {
+      "name": "market-alzaeem-ws",
+      "script": "npx",
+      "args": "tsx server/ws-server.ts",
+      "cwd": "/var/www/market-alzaeem/apps/web",
+      "instances": 1,
+      "exec_mode": "fork",
+      "watch": false,
+      "autorestart": true,
+      "stop_exit_codes": [0],
+      "exp_backoff_restart_delay": 100,
+      "max_memory_restart": "512M",
+      "kill_timeout": 5000,
+      "merge_logs": true,
+      "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
+      "error_file": "/var/log/pm2/market-alzaeem-ws-error.log",
+      "out_file": "/var/log/pm2/market-alzaeem-ws-out.log",
+      "env": {
+        "NODE_ENV": "production",
+        "WS_PORT": 3001,
+        "JWT_ACCESS_SECRET": ""
+      },
+      "env_production": {
+        "NODE_ENV": "production",
+        "WS_PORT": 3001,
+        "JWT_ACCESS_SECRET": ""
+      }
+    }
+  ]
+}

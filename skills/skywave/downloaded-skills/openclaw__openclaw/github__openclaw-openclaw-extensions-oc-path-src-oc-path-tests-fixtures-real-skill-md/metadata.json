@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-oc-path-src-oc-path-tests-fixtures-real-skill-md",
+  "name": "github",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Use gh for GitHub issues, PR status, CI/logs, comments, reviews, releases, and API queries.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/oc-path/src/oc-path/tests/fixtures/real",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/oc-path/src/oc-path/tests/fixtures/real/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

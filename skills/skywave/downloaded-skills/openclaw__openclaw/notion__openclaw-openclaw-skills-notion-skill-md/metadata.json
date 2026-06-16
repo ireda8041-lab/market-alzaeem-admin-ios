@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-notion-skill-md",
+  "name": "notion",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Notion CLI/API for pages, Markdown content, data sources, files, comments, search, Workers, and raw API calls.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/notion",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/notion/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

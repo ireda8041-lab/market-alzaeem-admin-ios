@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-meme-maker-skill-md",
+  "name": "meme-maker",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Search meme templates, suggest formats, and generate local or hosted image memes.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/meme-maker",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/meme-maker/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

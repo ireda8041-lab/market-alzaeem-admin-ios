@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-diffs-skills-diffs-skill-md",
+  "name": "diffs",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Use the diffs tool to produce real, shareable diffs (viewer URL, file artifact, or both) instead of manual edit summaries.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/diffs/skills/diffs",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/diffs/skills/diffs/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

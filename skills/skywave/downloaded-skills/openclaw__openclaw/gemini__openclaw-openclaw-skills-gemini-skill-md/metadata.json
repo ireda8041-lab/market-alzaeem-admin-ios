@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-gemini-skill-md",
+  "name": "gemini",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Gemini CLI one-shot prompts, summaries, generation, skills, hooks, MCP, or Gemma routing.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/gemini",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/gemini/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

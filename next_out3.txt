@@ -1,0 +1,354 @@
+﻿Γû▓ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3333
+- Network:       http://192.168.137.1:3333
+- Environments: .env
+Γ£ô Ready in 1417ms
+node.exe : ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ΓÜá Warning: Ne...not be correct.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ We detected multiple lockfiles and selected the directory of D:\blogs\elzaeem 
+supermarket\market-alzaeem\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if 
+it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * D:\blogs\elzaeem supermarket\market-alzaeem\apps\web\package-lock.json
+
+Γùï Compiling middleware ...
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: 
+https://nextjs.org/docs/messages/middleware-to-proxy
+- Experiments (use with caution):
+  ┬╖ optimizePackageImports
+
+ GET /api/health 200 in 1043ms (next.js: 845ms, proxy.ts: 159ms, application-code: 38ms)
+Γùï Compiling / ...
+
+
+
+
+<--- Last few GCs --->
+
+
+
+<--- Last few GCs --->
+<--- Last few GCs --->
+<--- Last few GCs --->
+<--- Last few GCs --->
+
+
+
+<--- Last few GCs --->
+
+
+<--- Last few GCs --->
+
+
+
+
+
+<--- JS stacktrace --->
+
+
+
+<--- JS stacktrace --->
+
+<--- JS stacktrace --->
+<--- JS stacktrace --->
+
+<--- JS stacktrace --->
+<--- JS stacktrace --->
+<--- JS stacktrace --->
+
+
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+
+
+
+
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+
+----- Native stack trace -----
+FATAL ERROR: Committing semi space failed. Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+----- Native stack trace -----
+
+
+----- Native stack trace -----
+----- Native stack trace -----
+----- Native stack trace -----
+
+
+
+
+#
+
+# Fatal JavaScript out of memory: MemoryChunk allocation failed during deserialization.
+#
+----- Native stack trace -----
+
+
+<--- Last few GCs --->
+
+[50744:000001A9BF103000]     1182 ms: Scavenge 6.4 (8.0) -> 6.3 (10.8) MB, pooled: 0 MB, 1.78 / 0.00 ms  (average mu = 
+1.000, current mu = 1.000) allocation failure; 
+[50744:000001A9BF103000]     1787 ms: Scavenge 9.2 (11.6) -> 8.3 (11.9) MB, pooled: 0 MB, 6.93 / 0.00 ms  (average mu 
+= 1.000, current mu = 1.000) allocation failure; 
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: NewSpace::EnsureCurrentCapacity Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+
+
+#
+# Fatal JavaScript out of memory: MemoryChunk allocation failed during deserialization.
+#
+----- Native stack trace -----
+
+ 1: 00007FF63FCF0CD7 
+ 2: 00007FF63FBC64FF 
+ 3: 00007FF640E2AAA6 
+ 4: 00007FF6407C5403 
+ 5: 00007FF6407B1F36 
+ 6: 00007FF64060E870 
+ 7: 00007FF6405D5891 
+ 8: 00007FF6405D5EB0 
+ 9: 00007FF6405D5BB6 
+10: 00007FF6405BB7FC 
+11: 00007FF6405FC3A6 
+12: 00007FF6405FC030 
+13: 00007FF6405FB718 
+14: 00007FF6405FAE91 
+15: 00007FF6402CE452 
+16: 00007FF6402CFD42 
+17: 00007FF6402CB835 
+18: 00007FF6402D03DF 
+19: 00007FF6402AB5A3 
+20: 00007FF6402C3CAA 
+21: 00007FF6402AB9EC 
+22: 00007FF640680A05 
+23: 00007FF6402B38C3 
+24: 00007FF6407BB061 
+25: 00007FF63FD304AD 
+26: 00007FF63FB158F5 
+27: 00007FF63FB1A9E3 
+28: 00007FF63FB0FAE5 
+29: 00007FF63FD51393 
+ 1: 00007FF63FCF0CD7 
+30: 00007FF64153FA5B 
+31: 00007FFDCF6FE957 BaseThreadInitThunk+23
+ 2: 00007FF63FC54568 
+32: 00007FFDD0FA7C1C RtlUserThreadStart+44
+ 3: 00007FF6407C53B1 
+ 4: 00007FF6407B1F36 
+ 5: 00007FF64060E870 
+ 6: 00007FF6405C64CD 
+ 7: 00007FF640617AB3 
+ 8: 00007FF64060793D 
+ 9: 00007FF6406034F5 
+10: 00007FF63FF8CF5D 
+ 1: 00007FF63FCF0CD7 
+ 2: 00007FF63FC54568 
+ 3: 00007FF6407C53B1 
+ 4: 00007FF6407B1F36 
+ 5: 00007FF64060E870 
+ 6: 00007FF6405C64CD 
+ 7: 00007FF640617AB3 
+ 8: 00007FF64060793D 
+ 9: 00007FF6406034F5 
+10: 00007FF63FF8CF5D 
+ 1: 00007FF63FCF0CD7 node::SetCppgcReference+16599
+ 2: 00007FF63FC54568 v8::base::CPU::num_virtual_address_bits+103336
+ 3: 00007FF6407C53B1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF6407B1F36 v8::Function::Experimental_IsNopFunction+3302
+ 5: 00007FF64060E870 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+33904
+ 6: 00007FF6405EB5F0 v8::internal::ThreadIsolation::JitPageReference::Size+92560
+ 7: 00007FF64061550B v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+61707
+ 8: 00007FF640617B1E v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+71454
+ 9: 00007FF64060793D v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5437
+10: 00007FF6406034F5 v8::internal::ThreadIsolation::JitPageReference::Size+190613
+11: 00007FF63FF8CF5D BIO_ssl_shutdown+189
+12: 7FF8000000000000 
+ 1: 00007FF63FCF0CD7 
+ 2: 00007FF63FC54568 
+ 3: 00007FF6407C53B1 
+ 4: 00007FF6407B1F36 
+ 5: 00007FF64060E870 
+ 6: 00007FF6405C64CD 
+ 7: 00007FF640617AB3 
+ 8: 00007FF64060793D 
+ 9: 00007FF6406034F5 
+10: 00007FF63FF8CF5D 
+ 1: 00007FF63FCF0CD7 node::SetCppgcReference+16599
+ 2: 00007FF63FC54568 v8::base::CPU::num_virtual_address_bits+103336
+ 3: 00007FF6407C53B1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 1: 00007FF63FCF0CD7 node::SetCppgcReference+16599
+ 4: 00007FF6407B1F36 v8::Function::Experimental_IsNopFunction+3302
+ 5: 00007FF64060E870 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+33904
+ 6: 00007FF6405C64CD v8::FixedArray::Length+130749
+ 2: 00007FF63FC54568 v8::base::CPU::num_virtual_address_bits+103336
+ 7: 00007FF640617AB3 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+71347
+ 3: 00007FF6407C53B1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 8: 00007FF64060793D v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5437
+ 4: 00007FF6407B1F36 v8::Function::Experimental_IsNopFunction+3302
+ 9: 00007FF6406034F5 v8::internal::ThreadIsolation::JitPageReference::Size+190613
+ 5: 00007FF64060E870 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+33904
+10: 00007FF63FF8CF5D BIO_ssl_shutdown+189
+ 6: 00007FF6405C64CD v8::FixedArray::Length+130749
+ 7: 00007FF640617AB3 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+71347
+ 8: 00007FF64060793D v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5437
+ 9: 00007FF6406034F5 v8::internal::ThreadIsolation::JitPageReference::Size+190613
+10: 00007FF63FF8CF5D BIO_ssl_shutdown+189
+ 1: 00007FF63FCF0CD7 node::SetCppgcReference+16599
+ 2: 00007FF63FC54568 v8::base::CPU::num_virtual_address_bits+103336
+ 3: 00007FF6407C53B1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF6407B1F36 v8::Function::Experimental_IsNopFunction+3302
+ 5: 00007FF64060E870 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+33904
+ 6: 00007FF6405C64CD v8::FixedArray::Length+130749
+ 7: 00007FF640617AB3 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+71347
+ 8: 00007FF64060793D v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5437
+ 9: 00007FF6406034F5 v8::internal::ThreadIsolation::JitPageReference::Size+190613
+10: 00007FF63FF8CF5D BIO_ssl_shutdown+189
+
+
+#
+# Fatal error in , line 0
+# Out of memory: HashMap::Initialize
+#
+#
+#
+#FailureMessage Object: 00000005031F9660
+----- Native stack trace -----
+
+ 1: 00007FF63FCF0CD7 
+ 2: 00007FF63FBC64FF 
+ 3: 00007FF640E2AAA6 
+ 4: 00007FF6407C5403 
+ 5: 00007FF6407B1F36 
+ 6: 00007FF64060E870 
+ 7: 00007FF6405D5891 
+ 8: 00007FF6405D5EB0 
+ 9: 00007FF6405D5BB6 
+10: 00007FF6405C569B 
+11: 00007FF6405C4CCA 
+12: 00007FF64061C6B0 
+13: 00007FF6406805B3 
+14: 00007FF6402B38C3 
+15: 00007FF6407BB061 
+16: 00007FF63FD304AD 
+17: 00007FF63FB158F5 
+18: 00007FF63FB1A9E3 
+19: 00007FF63FB0FAE5 
+20: 00007FF63FD51393 
+21: 00007FF64153FA5B 
+22: 00007FFDCF6FE957 BaseThreadInitThunk+23
+23: 00007FFDD0FA7C1C RtlUserThreadStart+44
+ 1: 00007FF63FCF0CD7 
+ 2: 00007FF63FBC64FF 
+ 3: 00007FF640E2AE45 
+ 4: 00007FF6407A3813 
+ 5: 00007FF6407A32A6 
+ 6: 00007FF6407A354C 
+ 7: 00007FF6407A33E8 
+ 8: 00007FF64036CBA0 
+ 9: 00007FF6403AA8EF 
+10: 00007FF6403AAF75 
+11: 00007FF6403A0428 
+12: 00007FF64039731D 
+13: 00007FF640397891 
+14: 00007FF640397721 
+15: 00007FF64039CC9E 
+16: 00007FF6403A58D7 
+17: 00007FF6403A2EA9 
+18: 00007FF6403976D4 
+19: 00007FF64039CC9E 
+20: 00007FF64039D14E 
+21: 00007FF6403A8EDF 
+22: 00007FF6403A0428 
+23: 00007FF64039731D 
+24: 00007FF640397891 
+25: 00007FF640397721 
+26: 00007FF64039CC9E 
+27: 00007FF6403A58D7 
+28: 00007FF6403A2EA9 
+29: 00007FF6403976D4 
+30: 00007FF64039CC9E 
+31: 00007FF64039D14E 
+32: 00007FF6403A8EDF 
+33: 00007FF6403A0428 
+34: 00007FF64039F727 
+35: 00007FF6403A0E4A 
+36: 00007FF6403922ED 
+37: 00007FF6403A5E3D 
+38: 00007FF64038B35C 
+39: 00007FF64072D460 
+40: 00007FF640732F84 
+41: 00007FF6407ACABD 
+42: 00007FF6407AC814 
+43: 00007FF63FC61E1D 
+44: 00007FF63FC62387 
+45: 000001561FE0FA64 
+
+
+#
+# Fatal error in , line 0
+# Out of memory: HashMap::Initialize
+#
+#
+#
+#FailureMessage Object: 000000C629DF9880
+----- Native stack trace -----
+
+
+
+#
+# Fatal process out of memory: Re-embedded builtins: set permissions
+#
+----- Native stack trace -----
+
+ 1: 00007FF63FCF0CD7 
+ 2: 00007FF63FBC64FF 
+ 3: 00007FF640E2AE45 
+ 4: 00007FF6407A3813 
+ 5: 00007FF6407A32A6 
+ 6: 00007FF6407A354C 
+ 7: 00007FF6407A33E8 
+ 8: 00007FF64036CBA0 
+ 9: 00007FF6403AA8EF 
+10: 00007FF6403AAF75 
+11: 00007FF6403A0428 
+12: 00007FF64039731D 
+13: 00007FF640397891 
+14: 00007FF640397721 
+15: 00007FF64039CC9E 
+16: 00007FF6403A58D7 
+17: 00007FF6403A2EA9 
+18: 00007FF6403976D4 
+19: 00007FF64039CC9E 
+20: 00007FF64039D14E 
+21: 00007FF6403A8EDF 
+22: 00007FF6403A0428 
+23: 00007FF64039731D 
+24: 00007FF640397891 
+25: 00007FF640397721 
+26: 00007FF64039CC9E 
+27: 00007FF6403A58D7 
+28: 00007FF6403A2EA9 
+29: 00007FF6403976D4 
+30: 00007FF64039CC9E 
+31: 00007FF64039D14E 
+32: 00007FF6403A8EDF 
+33: 00007FF6403A0428 
+34: 00007FF64039F727 
+35: 00007FF6403A0E4A 
+36: 00007FF6403922ED 
+37: 00007FF6403A5E3D 

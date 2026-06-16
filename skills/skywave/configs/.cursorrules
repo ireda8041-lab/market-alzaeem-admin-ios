@@ -1,0 +1,9 @@
+# Cursor Configuration for SkyWave
+
+## Skill Path
+Place SKILL.md in `~/.cursor/skills/skywave/SKILL.md`
+
+## Rules
+- Always use SkyWave as the master orchestrator for multi-domain tasks
+- Activate domain-specific sub-agents from AGENTS.md as needed
+- Follow phase gates between planning, implementation, and validation

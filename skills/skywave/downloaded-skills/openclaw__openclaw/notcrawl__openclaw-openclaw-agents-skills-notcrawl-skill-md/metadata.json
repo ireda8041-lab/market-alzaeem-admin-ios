@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-agents-skills-notcrawl-skill-md",
+  "name": "notcrawl",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Notion archive: search, sync freshness, pages/databases, Markdown exports, SQL counts, and Notcrawl repo work.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/notcrawl",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/.agents/skills/notcrawl/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-agents-skills-control-ui-e2e-skill-md",
+  "name": "control-ui-e2e",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Use when testing, fixing, or extending the OpenClaw Control UI GUI with Vitest + Playwright end-to-end checks, mocked Gateway WebSocket flows, mocked dashboard runs, screenshots/videos, or agent-verifiable browser proof.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/control-ui-e2e",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/.agents/skills/control-ui-e2e/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

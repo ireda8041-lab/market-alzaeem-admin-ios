@@ -1,0 +1,21 @@
+name: market_alzaeem_mobile
+
+packages:
+  - core_package
+  - customer_app
+  - admin_app
+
+scripts:
+  get:
+    run: melos exec -- flutter pub get
+  analyze:
+    run: melos exec -c 1 -- flutter analyze lib test
+    description: Run dart analyze in all packages
+
+  test:
+    run: melos exec -c 1 -- flutter test
+    description: Run tests in all packages
+  build_runner:
+    run: melos exec --depends-on="build_runner" -- dart run build_runner build --delete-conflicting-outputs
+  clean:
+    run: melos exec -- flutter clean

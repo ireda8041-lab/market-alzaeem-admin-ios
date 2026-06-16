@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>سوق الزعيم - لوحة إدارة الولاء</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Eb+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#e8a0a0",
+                        "primary-fixed": "#fbe8d8",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#504840",
+                        "tertiary-fixed": "#fce0e0",
+                        "surface-container": "#f2ece4",
+                        "on-secondary-fixed": "#2a2420",
+                        "on-surface-variant": "#605850",
+                        "on-error-container": "#7a1a10",
+                        "primary": "#c2652a",
+                        "secondary": "#78706a",
+                        "background": "#faf5ee",
+                        "secondary-container": "#eae2da",
+                        "secondary-fixed": "#eae2da",
+                        "on-tertiary-fixed-variant": "#6e3030",
+                        "secondary-fixed-dim": "#cec6be",
+                        "surface-container-highest": "#e6e0d6",
+                        "outline": "#9a9088",
+                        "inverse-surface": "#3a302a",
+                        "on-tertiary-container": "#3a2020",
+                        "on-primary-fixed": "#401a08",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#fbe8d8",
+                        "surface-container-high": "#ece6dc",
+                        "surface": "#faf5ee",
+                        "inverse-primary": "#f0a878",
+                        "inverse-on-surface": "#faf5ee",
+                        "surface-container-low": "#f6f0e8",
+                        "on-surface": "#3a302a",
+                        "error-container": "#fce4e0",
+                        "on-tertiary-fixed": "#2e1515",
+                        "surface-variant": "#ece6dc",
+                        "error": "#c0392b",
+                        "tertiary-container": "#d47070",
+                        "surface-dim": "#dcd6cc",
+                        "surface-tint": "#c2652a",
+                        "outline-variant": "#d8d0c8",
+                        "tertiary": "#8c3c3c",
+                        "on-background": "#3a302a",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#faf5ee",
+                        "on-secondary-container": "#605850",
+                        "primary-container": "#e08850",
+                        "on-primary-fixed-variant": "#8a4518",
+                        "primary-fixed-dim": "#f0a878",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Eb Garamond"],
+                        "display": ["Eb Garamond"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #faf5ee;
+        }
+        h1, h2, h3, .font-headline {
+            font-family: 'Eb Garamond', serif;
+        }
+        .custom-shadow {
+            box-shadow: 0 2px 16px rgba(58, 48, 42, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar Shell -->
+<aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low border-l border-outline-variant/60 shadow-sm flex flex-col z-50 transition-all duration-300">
+<div class="p-8 flex items-center gap-4">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div>
+<h1 class="font-headline text-2xl font-bold text-primary">سوق الزعيم</h1>
+<p class="text-xs text-on-surface-variant font-medium">لوحة الإدارة</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2 mt-4">
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>الرئيسية</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span>المبيعات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span>المنتجات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>العملاء</span>
+</a>
+<!-- Active Tab: Loyalty/Ops context -->
+<a class="bg-primary-container text-on-primary-container font-bold flex items-center gap-3 px-4 py-3 rounded-lg active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings_accessibility</span>
+<span>العمليات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">campaign</span>
+<span>التسويق</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span>التقارير</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary hover:bg-surface-container-high flex items-center gap-3 px-4 py-3 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>النظام</span>
+</a>
+</nav>
+<div class="p-6 mt-auto">
+<button class="w-full bg-primary text-white font-bold py-3 px-4 rounded-lg flex items-center justify-center gap-2 hover:bg-primary/90 transition-all shadow-md">
+<span class="material-symbols-outlined">add_circle</span>
+<span>إضافة منتج جديد</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="mr-72 min-h-screen">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-40 bg-surface/90 backdrop-blur-md border-b border-outline-variant/60 flex justify-between items-center px-8 h-16 rtl">
+<div class="flex items-center gap-8">
+<h2 class="font-headline text-xl font-bold text-primary">إدارة الولاء</h2>
+<nav class="hidden md:flex gap-6">
+<a class="text-primary border-b-2 border-primary pb-1 font-bold" href="#">الرئيسية</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الطلبات</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الإعدادات</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="bg-surface-container-lowest border-outline-variant/60 border rounded-full pr-10 pl-4 py-1.5 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all w-64" placeholder="بحث عن عميل..." type="text"/>
+</div>
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-tertiary rounded-full"></span>
+</button>
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2">
+<span class="material-symbols-outlined">help</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-outline-variant/60">
+<img alt="User Profile" data-alt="A professional close-up portrait of a middle-aged man with a friendly expression, set against a warm, sun-lit office background. The lighting is soft and natural, emphasizing warm linen and burnt sienna tones consistent with a luxury editorial aesthetic. The image is crisp with a shallow depth of field, focusing on his face while the warm background blurs elegantly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCynJ1ZyY1umPxjTfvPsGMMNWQhQh-1p41D8OKN-ttvqo4WyQmt_3ay6ZlfmNmSSPYxr0Ppsk-Y_t7E1ScEt_cCRhohE34nKzcHIXxgQzGns9hg7cmFqdV3jtUJKuKPFQelz-agCJ3rKy4dgjs8m2n-TwAbrEXMEGixRd02QogO-9BzN5Ko9Gv7rzPVbNsaaKdjRjJE0mMqILnPUa7NfjucVUdALP9B4xhxjKUv037x_PMSJBcDFr2vGZcuKFGN7yYTUFgfIQajPQw"/>
+</div>
+</div>
+</header>
+<section class="p-8 max-w-7xl mx-auto space-y-10">
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Total Wallets -->
+<div class="bg-white p-8 rounded-xl custom-shadow border border-outline-variant/30 flex flex-col justify-between group hover:border-primary/20 transition-all">
+<div class="flex justify-between items-start">
+<div class="bg-primary-fixed p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<span class="text-emerald-600 bg-emerald-50 px-2 py-1 rounded text-xs font-bold">+12%</span>
+</div>
+<div class="mt-6">
+<p class="text-on-surface-variant font-medium">إجمالي المحافظ النشطة</p>
+<h3 class="text-4xl font-headline font-bold mt-2">12,482</h3>
+</div>
+</div>
+<!-- Points Distributed -->
+<div class="bg-white p-8 rounded-xl custom-shadow border border-outline-variant/30 flex flex-col justify-between group hover:border-primary/20 transition-all">
+<div class="flex justify-between items-start">
+<div class="bg-tertiary-fixed p-3 rounded-lg text-tertiary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+</div>
+<span class="text-emerald-600 bg-emerald-50 px-2 py-1 rounded text-xs font-bold">+5.2%</span>
+</div>
+<div class="mt-6">
+<p class="text-on-surface-variant font-medium">النقاط الموزعة هذا الشهر</p>
+<h3 class="text-4xl font-headline font-bold mt-2">850,230</h3>
+</div>
+</div>
+<!-- Referrals -->
+<div class="bg-white p-8 rounded-xl custom-shadow border border-outline-variant/30 flex flex-col justify-between group hover:border-primary/20 transition-all">
+<div class="flex justify-between items-start">
+<div class="bg-secondary-container p-3 rounded-lg text-secondary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">group_add</span>
+</div>
+<span class="text-tertiary bg-tertiary-container/10 px-2 py-1 rounded text-xs font-bold">-2.1%</span>
+</div>
+<div class="mt-6">
+<p class="text-on-surface-variant font-medium">إجمالي الإحالات الناجحة</p>
+<h3 class="text-4xl font-headline font-bold mt-2">3,120</h3>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Tier Settings Section -->
+<div class="lg:col-span-1 bg-surface-container-low p-8 rounded-xl border border-outline-variant/40">
+<div class="flex items-center gap-2 mb-8">
+<span class="material-symbols-outlined text-primary">workspace_premium</span>
+<h3 class="font-headline text-2xl font-bold">إعدادات فئات العضوية</h3>
+</div>
+<div class="space-y-6">
+<!-- Bronze Tier -->
+<div class="p-4 bg-white rounded-lg border border-outline-variant/60 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="text-sm font-bold text-secondary">الفئة البرونزية</span>
+<span class="material-symbols-outlined text-secondary opacity-50">lock_open</span>
+</div>
+<label class="block text-xs text-on-surface-variant mb-1">الحد الأدنى للنقاط</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/60 border rounded-lg p-2 text-sm focus:ring-primary focus:border-primary" type="number" value="0"/>
+</div>
+<!-- Silver Tier -->
+<div class="p-4 bg-white rounded-lg border border-outline-variant/60 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="text-sm font-bold text-outline">الفئة الفضية</span>
+<span class="material-symbols-outlined text-outline">military_tech</span>
+</div>
+<label class="block text-xs text-on-surface-variant mb-1">الحد الأدنى للنقاط</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/60 border rounded-lg p-2 text-sm focus:ring-primary focus:border-primary" type="number" value="5000"/>
+</div>
+<!-- Gold Tier -->
+<div class="p-4 bg-white rounded-lg border-2 border-primary/30 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="text-sm font-bold text-primary">الفئة الذهبية</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<label class="block text-xs text-on-surface-variant mb-1">الحد الأدنى للنقاط</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/60 border rounded-lg p-2 text-sm focus:ring-primary focus:border-primary" type="number" value="15000"/>
+</div>
+<button class="w-full py-3 bg-primary text-white font-bold rounded-lg hover:brightness-110 transition-all shadow-sm">حفظ التغييرات</button>
+</div>
+</div>
+<!-- Manual Points Adjustment Table -->
+<div class="lg:col-span-2 bg-white rounded-xl custom-shadow border border-outline-variant/30 overflow-hidden">
+<div class="p-8 border-b border-outline-variant/40 flex justify-between items-center">
+<div>
+<h3 class="font-headline text-2xl font-bold">تعديل نقاط المستخدمين</h3>
+<p class="text-sm text-on-surface-variant">إدارة يدوية لنقاط الولاء والمكافآت</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-bold hover:underline">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+<span>تصفية</span>
+</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-right">
+<thead class="bg-surface-container-low text-on-surface-variant text-sm">
+<tr>
+<th class="px-8 py-4 font-semibold">المستخدم</th>
+<th class="px-8 py-4 font-semibold">الفئة الحالية</th>
+<th class="px-8 py-4 font-semibold">إجمالي النقاط</th>
+<th class="px-8 py-4 font-semibold">الإجراء</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30">
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">أ ع</div>
+<div>
+<p class="font-bold">أحمد علي</p>
+<p class="text-xs text-on-surface-variant">ahmed.ali@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="bg-primary-container/20 text-on-primary-fixed-variant text-xs px-3 py-1 rounded-full font-bold">ذهبية</span>
+</td>
+<td class="px-8 py-5 font-bold">18,240</td>
+<td class="px-8 py-5">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center font-bold text-secondary">س م</div>
+<div>
+<p class="font-bold">سارة محمود</p>
+<p class="text-xs text-on-surface-variant">sara.m@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="bg-outline-variant/40 text-on-surface-variant text-xs px-3 py-1 rounded-full font-bold">فضية</span>
+</td>
+<td class="px-8 py-5 font-bold">7,150</td>
+<td class="px-8 py-5">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary">م ك</div>
+<div>
+<p class="font-bold">محمد كمال</p>
+<p class="text-xs text-on-surface-variant">m.kamal@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="bg-secondary-container/30 text-secondary text-xs px-3 py-1 rounded-full font-bold">برونزية</span>
+</td>
+<td class="px-8 py-5 font-bold">1,200</td>
+<td class="px-8 py-5">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">ل ف</div>
+<div>
+<p class="font-bold">ليلى فهد</p>
+<p class="text-xs text-on-surface-variant">layla.f@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="bg-primary-container/20 text-on-primary-fixed-variant text-xs px-3 py-1 rounded-full font-bold">ذهبية</span>
+</td>
+<td class="px-8 py-5 font-bold">22,900</td>
+<td class="px-8 py-5">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-4 bg-surface-container-low/50 text-center">
+<button class="text-primary font-bold text-sm hover:underline">عرض جميع المستخدمين</button>
+</div>
+</div>
+</div>
+<!-- Marketing Campaigns Link -->
+<div class="bg-primary p-8 rounded-2xl relative overflow-hidden group">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(251,232,216,0.15),transparent)] pointer-events-none"></div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-6 text-white">
+<div class="text-center md:text-right">
+<h3 class="font-headline text-3xl font-bold mb-2">أطلق حملة نقاط جديدة</h3>
+<p class="opacity-90 max-w-lg">حفز عملائك من خلال مضاعفة النقاط على فئات مختارة خلال عطلة نهاية الأسبوع.</p>
+</div>
+<button class="bg-white text-primary px-8 py-3 rounded-full font-bold shadow-lg hover:scale-105 transition-transform duration-200">
+                        ابدأ الآن
+                    </button>
+</div>
+</div>
+</section>
+<!-- Footer spacing -->
+<div class="h-16"></div>
+</main>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('.active\\:scale-95').forEach(el => {
+            el.addEventListener('mousedown', () => el.classList.add('scale-95'));
+            el.addEventListener('mouseup', () => el.classList.remove('scale-95'));
+        });
+
+        // Search highlight effect
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('scale-[1.02]');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('scale-[1.02]');
+        });
+    </script>
+</body></html>

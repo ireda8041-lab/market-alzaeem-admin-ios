@@ -1,0 +1,80 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [main, master, develop]
+    paths:
+      - "apps/mobile_workspace/**"
+  pull_request:
+    branches: [main, master]
+    paths:
+      - "apps/mobile_workspace/**"
+
+jobs:
+  analyze:
+    name: Analyze & Test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/mobile_workspace
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.29.x
+
+      - name: Install Melos
+        run: dart pub global activate melos
+
+      - name: Bootstrap workspace
+        run: melos bootstrap
+
+      - name: Analyze
+        run: melos run analyze
+
+      - name: Run tests
+        run: melos run test
+
+  build-android:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/mobile_workspace
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.29.x
+
+      - name: Install Melos
+        run: dart pub global activate melos
+
+      - name: Bootstrap workspace
+        run: melos bootstrap
+
+      - name: Build admin APK
+        run: cd admin_app && flutter build apk --debug
+
+      - name: Build customer APK
+        run: cd customer_app && flutter build apk --debug
+
+      - name: Upload admin APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: admin-app-debug
+          path: apps/mobile_workspace/admin_app/build/app/outputs/flutter-apk/*.apk
+
+      - name: Upload customer APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: customer-app-debug
+          path: apps/mobile_workspace/customer_app/build/app/outputs/flutter-apk/*.apk

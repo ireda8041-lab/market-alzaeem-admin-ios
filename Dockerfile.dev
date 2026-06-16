@@ -1,0 +1,22 @@
+FROM node:20-alpine AS base
+RUN apk add --no-cache libc6-compat openssl
+
+FROM base AS deps
+WORKDIR /app
+COPY apps/web/package*.json ./
+COPY apps/web/prisma ./prisma
+RUN npm ci
+
+FROM base AS dev
+WORKDIR /app
+ENV NODE_ENV=development
+ENV NEXT_TELEMETRY_DISABLED=1
+
+COPY --from=deps /app/node_modules ./node_modules
+COPY apps/web .
+
+EXPOSE 3000
+ENV PORT=3000
+ENV HOSTNAME="0.0.0.0"
+
+CMD ["npm", "run", "dev"]

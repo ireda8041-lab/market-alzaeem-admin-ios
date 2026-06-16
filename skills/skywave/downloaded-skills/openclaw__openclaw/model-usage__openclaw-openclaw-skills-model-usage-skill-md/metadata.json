@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-model-usage-skill-md",
+  "name": "model-usage",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Summarize CodexBar local cost logs by model for Codex or Claude, including current or full breakdowns.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/model-usage",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/model-usage/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>سوق الزعيم - إدارة المنتجات</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Eb+Garamond:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#faf5ee",
+                    "surface-container-high": "#ece6dc",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#d8d0c8",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#605850",
+                    "on-tertiary-container": "#3a2020",
+                    "on-primary-fixed": "#401a08",
+                    "on-surface": "#3a302a",
+                    "surface-container-highest": "#e6e0d6",
+                    "secondary-fixed": "#eae2da",
+                    "secondary-container": "#eae2da",
+                    "primary-container": "#e08850",
+                    "on-secondary-fixed": "#2a2420",
+                    "on-surface-variant": "#605850",
+                    "surface-bright": "#faf5ee",
+                    "tertiary-container": "#d47070",
+                    "error": "#c0392b",
+                    "surface-dim": "#dcd6cc",
+                    "inverse-surface": "#3a302a",
+                    "on-background": "#3a302a",
+                    "surface-container": "#f2ece4",
+                    "tertiary": "#8c3c3c",
+                    "secondary-fixed-dim": "#cec6be",
+                    "tertiary-fixed": "#fce0e0",
+                    "surface-tint": "#c2652a",
+                    "on-primary-fixed-variant": "#8a4518",
+                    "on-error-container": "#7a1a10",
+                    "surface-variant": "#ece6dc",
+                    "primary-fixed-dim": "#f0a878",
+                    "background": "#faf5ee",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#f0a878",
+                    "on-tertiary-fixed-variant": "#6e3030",
+                    "error-container": "#fce4e0",
+                    "on-secondary-fixed-variant": "#504840",
+                    "surface": "#faf5ee",
+                    "on-tertiary-fixed": "#2e1515",
+                    "surface-container-low": "#f6f0e8",
+                    "on-primary-container": "#fbe8d8",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "primary": "#c2652a",
+                    "outline": "#9a9088",
+                    "tertiary-fixed-dim": "#e8a0a0",
+                    "primary-fixed": "#fbe8d8",
+                    "secondary": "#78706a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Eb Garamond"],
+                    "display": ["Eb Garamond"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #faf5ee; }
+        .font-headline { font-family: 'Eb Garamond', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-40 bg-surface/90 backdrop-blur-md flex justify-between items-center px-8 py-4 rtl h-16 border-b border-outline-variant/60">
+<div class="flex items-center gap-4">
+<span class="font-headline text-xl font-bold text-primary">سوق الزعيم</span>
+<nav class="hidden md:flex gap-6 mr-8">
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الرئيسية</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-bold" href="#">المنتجات</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الطلبات</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الإعدادات</a>
+</nav>
+</div>
+<div class="flex items-center gap-3">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="bg-surface-container-low border-none rounded-full pr-10 pl-4 py-1.5 text-sm focus:ring-2 focus:ring-primary/20 w-64" placeholder="بحث..." type="text"/>
+</div>
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2 transition-all"><span class="material-symbols-outlined">notifications</span></button>
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2 transition-all"><span class="material-symbols-outlined">help</span></button>
+<img alt="User Profile" class="w-8 h-8 rounded-full object-cover ml-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApMOoSti2gFDMbjKD4EovoasUYlKZ-4muYHvwDeg5K6ldhbaHOupMH7_Qz4bM1CwAe8yr2TcFDsbVcKA96nav7cz28cAhTy_WRL8ir4bpPI_HBoFBFARGPYgNV59BoQJddrPlQxw9V72cFV7qeI7I7oFrGNG5NEsaQg42WZUMOjJ22PKfilWThWMu_NyJwJ2XYYHJuCz39Sw8syG5yWrdvt6choAZsIB9YimAh9FIAK16qOL4ZgblDbn1eBh5Z9EXlpgmH9woHdqU"/>
+</div>
+</header>
+<div class="flex min-h-[calc(100vh-64px)]">
+<!-- SideNav -->
+<aside class="fixed right-0 top-16 h-full w-72 bg-surface-container-low border-l border-outline-variant/60 flex flex-col rtl hidden lg:flex">
+<div class="p-6">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">store</span>
+</div>
+<div>
+<h2 class="font-headline text-lg font-bold text-primary leading-tight">سوق الزعيم</h2>
+<p class="text-xs text-on-surface-variant">لوحة الإدارة</p>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-medium">الرئيسية</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-sm font-medium">المبيعات</span>
+</a>
+<a class="bg-primary-container text-on-primary-container font-bold flex items-center gap-3 px-4 py-3 rounded-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="text-sm">المنتجات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-sm font-medium">العملاء</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">settings_accessibility</span>
+<span class="text-sm font-medium">العمليات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-sm font-medium">التسويق</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-sm font-medium">التقارير</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">النظام</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto p-6">
+<button class="w-full bg-primary text-white py-3 rounded-lg flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined">add</span>
+<span class="font-bold text-sm">إضافة منتج جديد</span>
+</button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 lg:mr-72 p-8">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+<div>
+<h1 class="font-headline text-4xl font-bold text-on-surface">إدارة المنتجات</h1>
+<p class="text-on-surface-variant mt-1">إجمالي المنتجات المسجلة: <span class="font-bold text-primary">1,284</span></p>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none border border-outline-variant text-on-surface px-5 py-2.5 rounded-lg flex items-center justify-center gap-2 hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">file_download</span>
+                        تصدير البيانات
+                    </button>
+<button class="flex-1 md:flex-none bg-primary text-white px-6 py-2.5 rounded-lg flex items-center justify-center gap-2 hover:opacity-95 shadow-lg shadow-primary/10 transition-all active:scale-95">
+<span class="material-symbols-outlined">add_circle</span>
+                        إضافة منتج
+                    </button>
+</div>
+</div>
+<!-- Filters & Stats Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-8">
+<div class="lg:col-span-3 bg-white p-6 rounded-xl shadow-[0_2px_16px_rgba(58,48,42,0.04)] border border-outline-variant/40">
+<div class="flex flex-wrap items-center gap-4">
+<div class="flex-1 min-w-[240px] relative">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-low border border-outline-variant/60 rounded-lg pr-11 pl-4 py-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" placeholder="البحث حسب اسم المنتج أو SKU..." type="text"/>
+</div>
+<select class="bg-surface-container-low border-outline-variant/60 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20 min-w-[140px]">
+<option>الفئة</option>
+<option>العطور</option>
+<option>البخور</option>
+<option>الزيوت العطرية</option>
+</select>
+<select class="bg-surface-container-low border-outline-variant/60 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20 min-w-[140px]">
+<option>الحالة</option>
+<option>نشط</option>
+<option>غير نشط</option>
+<option>نفذ المخزون</option>
+</select>
+<button class="bg-surface-container-high p-3 rounded-lg hover:bg-primary/10 hover:text-primary transition-all">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+<div class="bg-primary/5 p-6 rounded-xl border border-primary/10 flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-medium">تنبيه المخزون</p>
+<p class="text-2xl font-bold text-on-surface leading-none">12 منتجاً</p>
+</div>
+</div>
+</div>
+<!-- Products Table -->
+<div class="bg-white rounded-2xl shadow-[0_2px_16px_rgba(58,48,42,0.04)] border border-outline-variant/40 overflow-hidden">
+<div class="overflow-x-auto scrollbar-hide">
+<table class="w-full text-right border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant/60">
+<th class="px-6 py-5 font-bold text-sm text-on-surface-variant">المنتج</th>
+<th class="px-6 py-5 font-bold text-sm text-on-surface-variant">الفئة</th>
+<th class="px-6 py-5 font-bold text-sm text-on-surface-variant">السعر (تجزئة/جملة)</th>
+<th class="px-6 py-5 font-bold text-sm text-on-surface-variant">المخزون</th>
+<th class="px-6 py-5 font-bold text-sm text-on-surface-variant">الحالة</th>
+<th class="px-6 py-5 font-bold text-sm text-on-surface-variant text-center">الإجراءات</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/40">
+<!-- Product Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A luxury perfume bottle made of amber glass with a golden cap, placed on a warm linen textured surface. The lighting is soft and golden, creating a sun-baked desert aesthetic with elegant shadows. The overall mood is sophisticated and minimal, adhering to a warm Sahara-inspired luxury palette with earthy tones and high-end photographic quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5V91gm_ABHrDJm5CyB8V80JfNEZ_zPCkGj5yE4umnVtc4UAeDvDfhPHJsWtiSptR3IoTWlXQI5Oy8HriL44-nRH6aZXtZLGkumGwwdstNXxt44kqkLQc-YAh3mfQR53BMYoyE--vc2yaVasjulpcIFwYl7dVK6CXKeYBV_Jf1QgSncen01AOw1od2k3pobZQbHCzcFSIggFTuL1Kf7sy6q4LkZamTCEA31Yq7psYnkQIhqLirrdHZzbW-YeFLu_t-7RF9GjuQ56o"/>
+</div>
+<div>
+<p class="font-bold text-on-surface group-hover:text-primary transition-colors">عطر العود الملكي</p>
+<p class="text-xs text-outline font-mono uppercase tracking-wider mt-1">SKU: AZ-9920-UD</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary-container text-on-secondary-container">
+                                        العطور الفاخرة
+                                    </span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-on-surface">450.00 ر.س</span>
+<span class="text-xs text-outline line-through">320.00 ر.س</span>
+</div>
+</td>
+<td class="px-6 py-4 min-w-[140px]">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-bold text-on-surface">84 قطعة</span>
+<span class="text-outline">84%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5">
+<div class="bg-primary h-1.5 rounded-full" style="width: 84%"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700">
+<span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                                        نشط
+                                    </span>
+</td>
+<td class="px-6 py-4">
+<div class="flex justify-center items-center gap-2">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-primary hover:bg-primary/10 transition-all"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-tertiary hover:bg-tertiary/10 transition-all"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container-high transition-all"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Product Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Premium organic incense sticks bundled with a rustic twine, resting on a textured handmade paper background. The scene is illuminated by warm, directional light suggesting a late afternoon sun. A soft, earthy color palette of beige, tan, and terracotta creates a peaceful, authentic atmosphere. Detailed texture of the incense and the natural fibers is prominent." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDizg-0LoSN4lx9dwpbW8BEfjRCp_CLlk8hZ-cmVMjJp7l4oKW4746dYCnEhWOCp1EwQKLAGlbV9fhbJ0ICrn8M5_krG4iTN5NqpQGGr4Cl7F9sznyRZ8mllaAgJbd4Lc-Z0yswl3xP-DoXEXUQ65QBejR8iiJUoWpgEVkY_7YvqNZZE-XZ9raPil90qSH4sG7HsZkNL2bL5F0MTrb5Wu2yIA2eqReElYOa5tcDQnPkORwumijPlfnFUuqQD8KCKV1czqnFNuLhGtI"/>
+</div>
+<div>
+<p class="font-bold text-on-surface group-hover:text-primary transition-colors">بخور مروكي سوبر</p>
+<p class="text-xs text-outline font-mono uppercase tracking-wider mt-1">SKU: AZ-4431-BK</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary-container text-on-secondary-container">
+                                        بخور ممتاز
+                                    </span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-on-surface">1,200.00 ر.س</span>
+<span class="text-xs text-outline line-through">950.00 ر.س</span>
+</div>
+</td>
+<td class="px-6 py-4 min-w-[140px]">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs text-tertiary">
+<span class="font-bold">5 قطع</span>
+<span>5%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5">
+<div class="bg-tertiary h-1.5 rounded-full" style="width: 5%"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                                        مخزون منخفض
+                                    </span>
+</td>
+<td class="px-6 py-4">
+<div class="flex justify-center items-center gap-2">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-primary hover:bg-primary/10 transition-all"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-tertiary hover:bg-tertiary/10 transition-all"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container-high transition-all"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+<!-- Product Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A collection of small artisanal glass vials filled with golden-hued essential oils, arranged artistically on a block of raw sandstone. The background is a soft, sun-washed cream wall. The lighting creates crisp but warm shadows, emphasizing the purity and organic nature of the oils. Minimalist design with a focus on natural materials and earthy, burnt sienna accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAw5p1L-vw39yIPWtwa-jNLAe0VOqfCer0uFoXY_8bq97hBaz-nLSyxdhv0LET9MYLnpmAtFjyOJZMqHIU3zkZLv-V3slzalyyc6cAS0Nhd3a8Y8jGzVUPtttCFWxo4Lrmx2lbiE02YO698gGaDTVcItI9gWi8RZde9Z8qJHb21p82N9tgMCyynjW3WlnOMthqTF0EMiMdkr_6fUYovWErErf49dxhTguiel-gDc8ZDsM4wGOXZ4ZLZ5GxAmF9WhvFBf0NttAm95Q"/>
+</div>
+<div>
+<p class="font-bold text-on-surface group-hover:text-primary transition-colors">مجموعة الزيوت العطرية</p>
+<p class="text-xs text-outline font-mono uppercase tracking-wider mt-1">SKU: AZ-1102-OL</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary-container text-on-secondary-container">
+                                        الزيوت الطبيعية
+                                    </span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-on-surface">275.00 ر.س</span>
+<span class="text-xs text-outline line-through">190.00 ر.س</span>
+</div>
+</td>
+<td class="px-6 py-4 min-w-[140px]">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-bold text-on-surface">242 قطعة</span>
+<span class="text-outline">100%</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5">
+<div class="bg-primary h-1.5 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-600">
+<span class="w-1.5 h-1.5 rounded-full bg-gray-400"></span>
+                                        غير نشط
+                                    </span>
+</td>
+<td class="px-6 py-4">
+<div class="flex justify-center items-center gap-2">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-primary hover:bg-primary/10 transition-all"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-tertiary hover:bg-tertiary/10 transition-all"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container-high transition-all"><span class="material-symbols-outlined text-[20px]">more_vert</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-6 py-4 bg-surface-container-low/30 border-t border-outline-variant/40 flex items-center justify-between">
+<p class="text-sm text-on-surface-variant">عرض 1-3 من أصل 1,284 منتج</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center border border-outline-variant hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center bg-primary text-white font-bold">1</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center border border-outline-variant hover:bg-surface-container transition-all">2</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center border border-outline-variant hover:bg-surface-container transition-all">3</button>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center border border-outline-variant hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Mobile Bottom Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface/95 backdrop-blur-lg border-t border-outline-variant/30 px-6 py-3 flex justify-between items-center z-50">
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px]">الرئيسية</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="text-[10px] font-bold">المنتجات</span>
+</button>
+<div class="relative -top-6">
+<button class="w-14 h-14 bg-primary text-white rounded-full shadow-lg shadow-primary/30 flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px]">الطلبات</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px]">حسابي</span>
+</button>
+</nav>
+<script>
+        // Simple micro-interactions
+        document.querySelectorAll('button, a').forEach(elem => {
+            elem.addEventListener('mousedown', () => {
+                elem.classList.add('scale-95');
+            });
+            elem.addEventListener('mouseup', () => {
+                elem.classList.remove('scale-95');
+            });
+            elem.addEventListener('mouseleave', () => {
+                elem.classList.remove('scale-95');
+            });
+        });
+    </script>
+</body></html>

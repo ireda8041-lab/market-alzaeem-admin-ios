@@ -1,0 +1,8 @@
+*.iml
+.idea/
+.dart_tool/
+.dart_tool/
+.packages
+.pub/
+build/
+*.lock

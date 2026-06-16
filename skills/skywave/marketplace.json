@@ -1,0 +1,76 @@
+{
+  "name": "skywave",
+  "description": "Enterprise-grade master skill for full-stack digital product development. Covers web, mobile, desktop, backend, UI/UX, SEO/AEO/GEO, schema/entity, content/blog, automation, security, performance, analytics, design systems, and more.",
+  "version": "3.0.0",
+  "author": "SkyWave Professional",
+  "icon": "🌊",
+  "tags": ["master", "orchestrator", "full-stack", "seo", "ux", "automation", "security", "enterprise", "devops", "content", "mobile", "desktop", "ai"],
+  "platforms": ["codex", "claude-code", "gemini-cli", "cursor", "copilot"],
+  "source": "./",
+  "strict": false,
+  "skills": [
+    "./SKILL.md"
+  ],
+  "references": [
+    "./references/seo-aeo-geo-complete.md",
+    "./references/schema-entity-strategy.md",
+    "./references/content-blog-system.md",
+    "./references/ui-ux-design.md",
+    "./references/web-development.md",
+    "./references/security-privacy.md",
+    "./references/performance-cwv.md",
+    "./references/analytics-conversion.md",
+    "./references/automation-playbook.md",
+    "./references/human-content-quality.md"
+  ],
+  "agents": [
+    {
+      "name": "seo-auditor",
+      "description": "Full-site SEO audit with technical, on-page, off-page analysis"
+    },
+    {
+      "name": "content-writer",
+      "description": "Human-voice content writer with anti-AI enforcement"
+    },
+    {
+      "name": "schema-architect",
+      "description": "Schema.org strategy and JSON-LD generation"
+    },
+    {
+      "name": "ui-designer",
+      "description": "Wireframes, design tokens, accessibility specs"
+    },
+    {
+      "name": "fullstack-engineer",
+      "description": "Full-stack implementation with clean architecture"
+    },
+    {
+      "name": "security-hardener",
+      "description": "OWASP audit, security headers, auth review"
+    },
+    {
+      "name": "automation-engineer",
+      "description": "n8n workflows, Playwright, MCP servers, CI/CD"
+    },
+    {
+      "name": "performance-tuner",
+      "description": "Core Web Vitals optimization"
+    },
+    {
+      "name": "analytics-planner",
+      "description": "Event tracking, funnels, dashboards, CRO"
+    },
+    {
+      "name": "business-analyzer",
+      "description": "Market research, unit economics, pricing strategy"
+    },
+    {
+      "name": "enterprise-compliance",
+      "description": "GDPR, HIPAA, SOC 2, PCI-DSS compliance"
+    },
+    {
+      "name": "incident-responder",
+      "description": "Production incident triage, RCA, postmortem"
+    }
+  ]
+}

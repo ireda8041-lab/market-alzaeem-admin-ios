@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-gh-issues-skill-md",
+  "name": "gh-issues",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Fetch GitHub issues, select candidates, spawn background fix agents, open PRs, and optionally process PR review comments.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/gh-issues",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/gh-issues/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

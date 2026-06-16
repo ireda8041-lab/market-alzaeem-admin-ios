@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-agents-skills-autoreview-skill-md",
+  "name": "autoreview",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Auto Review closeout. Codex review is the default when no engine is set and is the recommended reviewer.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/autoreview",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/.agents/skills/autoreview/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

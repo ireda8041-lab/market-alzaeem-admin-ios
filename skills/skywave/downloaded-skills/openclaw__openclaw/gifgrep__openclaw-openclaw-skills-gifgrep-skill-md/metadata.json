@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-gifgrep-skill-md",
+  "name": "gifgrep",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/gifgrep",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/gifgrep/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

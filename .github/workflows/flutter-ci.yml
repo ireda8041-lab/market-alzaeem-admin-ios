@@ -1,0 +1,139 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/mobile_workspace/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "apps/mobile_workspace/**"
+
+env:
+  FLUTTER_VERSION: "3.44.0"
+  JAVA_VERSION: "17"
+
+jobs:
+  analyze:
+    name: Analyze
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+
+      - uses: actions/cache@v4
+        with:
+          path: /opt/hostedtoolcache/flutter
+          key: ${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}-${{ hashFiles('apps/mobile_workspace/**/pubspec.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}-
+
+      - name: Get dependencies (customer_app)
+        working-directory: apps/mobile_workspace/customer_app
+        run: flutter pub get
+
+      - name: Analyze customer_app
+        working-directory: apps/mobile_workspace/customer_app
+        run: flutter analyze
+
+      - name: Get dependencies (admin_app)
+        working-directory: apps/mobile_workspace/admin_app
+        run: flutter pub get
+
+      - name: Analyze admin_app
+        working-directory: apps/mobile_workspace/admin_app
+        run: flutter analyze
+
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+
+      - uses: actions/cache@v4
+        with:
+          path: /opt/hostedtoolcache/flutter
+          key: ${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}-${{ hashFiles('apps/mobile_workspace/**/pubspec.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}-
+
+      - name: Get dependencies (customer_app)
+        working-directory: apps/mobile_workspace/customer_app
+        run: flutter pub get
+
+      - name: Run customer_app tests
+        working-directory: apps/mobile_workspace/customer_app
+        run: flutter test
+
+      - name: Get dependencies (admin_app)
+        working-directory: apps/mobile_workspace/admin_app
+        run: flutter pub get
+
+      - name: Run admin_app tests
+        working-directory: apps/mobile_workspace/admin_app
+        run: flutter test
+
+  build:
+    name: Build APK
+    runs-on: ubuntu-latest
+    needs: [analyze, test]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          java-version: ${{ env.JAVA_VERSION }}
+          distribution: "temurin"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+
+      - uses: actions/cache@v4
+        with:
+          path: /opt/hostedtoolcache/flutter
+          key: ${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}-${{ hashFiles('apps/mobile_workspace/**/pubspec.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-flutter-${{ env.FLUTTER_VERSION }}-
+
+      - name: Get dependencies (customer_app)
+        working-directory: apps/mobile_workspace/customer_app
+        run: flutter pub get
+
+      - name: Build customer_app APK (debug)
+        working-directory: apps/mobile_workspace/customer_app
+        run: flutter build apk --debug
+
+      - name: Upload customer_app APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: customer-app-debug-apk
+          path: apps/mobile_workspace/customer_app/build/app/outputs/flutter-apk/*.apk
+          retention-days: 7
+
+      - name: Get dependencies (admin_app)
+        working-directory: apps/mobile_workspace/admin_app
+        run: flutter pub get
+
+      - name: Build admin_app APK (debug)
+        working-directory: apps/mobile_workspace/admin_app
+        run: flutter build apk --debug
+
+      - name: Upload admin_app APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: admin-app-debug-apk
+          path: apps/mobile_workspace/admin_app/build/app/outputs/flutter-apk/*.apk
+          retention-days: 7

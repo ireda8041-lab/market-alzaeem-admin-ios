@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-agents-skills-gitcrawl-skill-md",
+  "name": "gitcrawl",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "GitHub archive: issue/PR search, sync freshness, duplicate clusters, gh-shim PR status, and Gitcrawl repo work.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/gitcrawl",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/.agents/skills/gitcrawl/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

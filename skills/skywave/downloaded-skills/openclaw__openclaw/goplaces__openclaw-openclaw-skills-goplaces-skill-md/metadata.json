@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-goplaces-skill-md",
+  "name": "goplaces",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Query Google Places for text search, place details, resolve, reviews, or scriptable JSON via goplaces.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/goplaces",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/goplaces/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

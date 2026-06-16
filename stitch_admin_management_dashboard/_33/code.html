@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Eb+Garamond:wght@400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#e8a0a0",
+                    "primary-fixed": "#fbe8d8",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#504840",
+                    "tertiary-fixed": "#fce0e0",
+                    "surface-container": "#f2ece4",
+                    "on-secondary-fixed": "#2a2420",
+                    "on-surface-variant": "#605850",
+                    "on-error-container": "#7a1a10",
+                    "primary": "#c2652a",
+                    "secondary": "#78706a",
+                    "background": "#faf5ee",
+                    "secondary-container": "#eae2da",
+                    "secondary-fixed": "#eae2da",
+                    "on-tertiary-fixed-variant": "#6e3030",
+                    "secondary-fixed-dim": "#cec6be",
+                    "surface-container-highest": "#e6e0d6",
+                    "outline": "#9a9088",
+                    "inverse-surface": "#3a302a",
+                    "on-tertiary-container": "#3a2020",
+                    "on-primary-fixed": "#401a08",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#fbe8d8",
+                    "surface-container-high": "#ece6dc",
+                    "surface": "#faf5ee",
+                    "inverse-primary": "#f0a878",
+                    "inverse-on-surface": "#faf5ee",
+                    "surface-container-low": "#f6f0e8",
+                    "on-surface": "#3a302a",
+                    "error-container": "#fce4e0",
+                    "on-tertiary-fixed": "#2e1515",
+                    "surface-variant": "#ece6dc",
+                    "error": "#c0392b",
+                    "tertiary-container": "#d47070",
+                    "surface-dim": "#dcd6cc",
+                    "surface-tint": "#c2652a",
+                    "outline-variant": "#d8d0c8",
+                    "tertiary": "#8c3c3c",
+                    "on-background": "#3a302a",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#faf5ee",
+                    "on-secondary-container": "#605850",
+                    "primary-container": "#e08850",
+                    "on-primary-fixed-variant": "#8a4518",
+                    "primary-fixed-dim": "#f0a878",
+                    "on-secondary": "#ffffff"
+            },
+            "fontFamily": {
+                    "headline": ["Eb Garamond"],
+                    "display": ["Eb Garamond"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3 { font-family: 'Eb Garamond', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .strength-bar { transition: width 0.3s ease, background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- Top Navigation Bar (Simplified for Transactional Page) -->
+<header class="sticky top-0 w-full z-40 bg-surface/90 backdrop-blur-md flex justify-between items-center px-8 py-4 rtl h-16">
+<div class="flex items-center gap-2">
+<span class="font-headline text-xl font-bold text-primary">سوق الزعيم</span>
+</div>
+<div class="flex items-center gap-4">
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-sm font-medium" href="#">العودة لتسجيل الدخول</a>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center p-6 relative overflow-hidden">
+<!-- Abstract Background Elements -->
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-tertiary/5 rounded-full blur-3xl"></div>
+<div class="w-full max-w-md z-10">
+<!-- Reset Card -->
+<div class="bg-surface-container-low p-8 md:p-10 rounded-2xl shadow-[0_2px_16px_rgba(58,48,42,0.04)] border border-outline-variant/60">
+<div class="text-center mb-10">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary-fixed mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">lock_reset</span>
+</div>
+<h1 class="text-4xl font-headline font-bold text-on-surface tracking-tight leading-tight">إعادة تعيين كلمة المرور</h1>
+<p class="text-on-surface-variant mt-3 font-body">يرجى اختيار كلمة مرور قوية وفريدة لحماية حسابك في سوق الزعيم.</p>
+</div>
+<form class="space-y-6" id="reset-form">
+<!-- New Password -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant px-1" for="new-password">كلمة المرور الجديدة</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border border-outline-variant/60 rounded-lg px-4 py-3.5 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" id="new-password" name="new-password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute left-3 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" onclick="togglePassword('new-password')" type="button">
+<span class="material-symbols-outlined" id="new-password-icon">visibility</span>
+</button>
+</div>
+<!-- Strength Indicator -->
+<div class="mt-3 space-y-2">
+<div class="flex justify-between items-center text-[10px] uppercase tracking-wider font-bold text-outline">
+<span>قوة كلمة المرور</span>
+<span id="strength-label">ضعيفة</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="strength-bar h-full w-[20%] bg-error" id="strength-bar"></div>
+</div>
+<ul class="text-xs text-on-surface-variant space-y-1 mt-2">
+<li class="flex items-center gap-2 transition-colors" id="rule-length">
+<span class="material-symbols-outlined text-[14px]">circle</span> 8 أحرف على الأقل
+                                </li>
+<li class="flex items-center gap-2 transition-colors" id="rule-mixed">
+<span class="material-symbols-outlined text-[14px]">circle</span> أرقام ورموز خاصة
+                                </li>
+</ul>
+</div>
+</div>
+<!-- Confirm Password -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant px-1" for="confirm-password">تأكيد كلمة المرور</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border border-outline-variant/60 rounded-lg px-4 py-3.5 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" id="confirm-password" name="confirm-password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute left-3 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" onclick="togglePassword('confirm-password')" type="button">
+<span class="material-symbols-outlined" id="confirm-password-icon">visibility</span>
+</button>
+</div>
+<p class="text-xs text-error hidden" id="match-error">كلمتا المرور غير متطابقتين</p>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-bold text-lg hover:shadow-lg active:scale-95 transition-all duration-150 flex items-center justify-center gap-2" type="submit">
+<span>تحديث كلمة المرور</span>
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+</form>
+<div class="mt-8 pt-6 border-t border-outline-variant/40 text-center">
+<p class="text-sm text-on-surface-variant">هل تواجه مشكلة؟ <a class="text-primary font-bold hover:underline" href="#">تواصل مع الدعم الفني</a></p>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="mt-8 flex justify-center items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl">verified_user</span>
+<span class="text-[10px] font-bold mt-1">تشفير آمن</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl">privacy_tip</span>
+<span class="text-[10px] font-bold mt-1">حماية البيانات</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl">security</span>
+<span class="text-[10px] font-bold mt-1">معايير عالمية</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Success Modal (Hidden by default) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" id="success-modal">
+<div class="bg-surface-container-low max-w-sm w-full p-8 rounded-2xl text-center shadow-2xl scale-90 transition-transform duration-300" id="modal-content">
+<div class="w-20 h-20 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="text-3xl font-headline font-bold mb-2">تم التغيير بنجاح</h2>
+<p class="text-on-surface-variant mb-8 font-body">لقد تم تحديث كلمة مرور حسابك في سوق الزعيم بنجاح. يمكنك الآن تسجيل الدخول.</p>
+<a class="block w-full bg-primary text-on-primary py-3.5 rounded-lg font-bold transition-all hover:bg-primary/90" href="#">الدخول إلى حسابي</a>
+</div>
+</div>
+<footer class="py-8 px-8 text-center text-on-surface-variant/60 text-xs font-medium">
+        © ٢٠٢٤ سوق الزعيم. جميع الحقوق محفوظة. تم التصميم بمعايير أمان عالية.
+    </footer>
+<script>
+        function togglePassword(id) {
+            const input = document.getElementById(id);
+            const icon = document.getElementById(id + '-icon');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.innerText = 'visibility_off';
+            } else {
+                input.type = 'password';
+                icon.innerText = 'visibility';
+            }
+        }
+
+        const newPassword = document.getElementById('new-password');
+        const confirmPassword = document.getElementById('confirm-password');
+        const strengthBar = document.getElementById('strength-bar');
+        const strengthLabel = document.getElementById('strength-label');
+        const ruleLength = document.getElementById('rule-length');
+        const ruleMixed = document.getElementById('rule-mixed');
+        const matchError = document.getElementById('match-error');
+        const resetForm = document.getElementById('reset-form');
+        const successModal = document.getElementById('success-modal');
+        const modalContent = document.getElementById('modal-content');
+
+        newPassword.addEventListener('input', () => {
+            const val = newPassword.value;
+            let score = 0;
+
+            if (val.length >= 8) {
+                score += 40;
+                ruleLength.classList.add('text-primary');
+                ruleLength.querySelector('span').innerText = 'check_circle';
+            } else {
+                ruleLength.classList.remove('text-primary');
+                ruleLength.querySelector('span').innerText = 'circle';
+            }
+
+            if (/[0-9]/.test(val) && /[^A-Za-z0-9]/.test(val)) {
+                score += 40;
+                ruleMixed.classList.add('text-primary');
+                ruleMixed.querySelector('span').innerText = 'check_circle';
+            } else {
+                ruleMixed.classList.remove('text-primary');
+                ruleMixed.querySelector('span').innerText = 'circle';
+            }
+
+            if (/[A-Z]/.test(val) || /[a-z]/.test(val)) {
+                score += 20;
+            }
+
+            strengthBar.style.width = score + '%';
+            
+            if (score <= 40) {
+                strengthBar.className = 'strength-bar h-full bg-error';
+                strengthLabel.innerText = 'ضعيفة';
+                strengthLabel.className = 'text-error';
+            } else if (score <= 80) {
+                strengthBar.className = 'strength-bar h-full bg-primary-container';
+                strengthLabel.innerText = 'متوسطة';
+                strengthLabel.className = 'text-primary-container';
+            } else {
+                strengthBar.className = 'strength-bar h-full bg-primary';
+                strengthLabel.innerText = 'قوية جداً';
+                strengthLabel.className = 'text-primary';
+            }
+            
+            checkMatch();
+        });
+
+        confirmPassword.addEventListener('input', checkMatch);
+
+        function checkMatch() {
+            if (confirmPassword.value === '') {
+                matchError.classList.add('hidden');
+                return;
+            }
+            if (newPassword.value !== confirmPassword.value) {
+                matchError.classList.remove('hidden');
+            } else {
+                matchError.classList.add('hidden');
+            }
+        }
+
+        resetForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (newPassword.value === confirmPassword.value && newPassword.value.length >= 8) {
+                successModal.classList.remove('opacity-0', 'pointer-events-none');
+                modalContent.classList.remove('scale-90');
+                modalContent.classList.add('scale-100');
+            }
+        });
+    </script>
+</body></html>

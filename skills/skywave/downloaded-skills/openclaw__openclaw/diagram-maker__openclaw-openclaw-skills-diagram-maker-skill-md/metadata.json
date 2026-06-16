@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-diagram-maker-skill-md",
+  "name": "diagram-maker",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Create SVG/HTML or Excalidraw diagrams for concepts, architecture, flows, and whiteboards.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/diagram-maker",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/diagram-maker/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

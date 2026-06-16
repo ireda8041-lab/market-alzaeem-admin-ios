@@ -1,0 +1,4 @@
+interface:
+  display_name: "SkyWave"
+  short_description: "Personal master workflow with curated internal and external skill routing"
+  default_prompt: "Use $skywave as the project entrypoint. Route by phase, prefer installed skills first, use curated external skill sources only when needed, and keep UX, SEO, security, performance, analytics, validation, and release gates explicit."

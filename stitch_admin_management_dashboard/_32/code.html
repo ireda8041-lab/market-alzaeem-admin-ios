@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Eb+Garamond:wght@400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#e8a0a0",
+                    "primary-fixed": "#fbe8d8",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#504840",
+                    "tertiary-fixed": "#fce0e0",
+                    "surface-container": "#f2ece4",
+                    "on-secondary-fixed": "#2a2420",
+                    "on-surface-variant": "#605850",
+                    "on-error-container": "#7a1a10",
+                    "primary": "#c2652a",
+                    "secondary": "#78706a",
+                    "background": "#faf5ee",
+                    "secondary-container": "#eae2da",
+                    "secondary-fixed": "#eae2da",
+                    "on-tertiary-fixed-variant": "#6e3030",
+                    "secondary-fixed-dim": "#cec6be",
+                    "surface-container-highest": "#e6e0d6",
+                    "outline": "#9a9088",
+                    "inverse-surface": "#3a302a",
+                    "on-tertiary-container": "#3a2020",
+                    "on-primary-fixed": "#401a08",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#fbe8d8",
+                    "surface-container-high": "#ece6dc",
+                    "surface": "#faf5ee",
+                    "inverse-primary": "#f0a878",
+                    "inverse-on-surface": "#faf5ee",
+                    "surface-container-low": "#f6f0e8",
+                    "on-surface": "#3a302a",
+                    "error-container": "#fce4e0",
+                    "on-tertiary-fixed": "#2e1515",
+                    "surface-variant": "#ece6dc",
+                    "error": "#c0392b",
+                    "tertiary-container": "#d47070",
+                    "surface-dim": "#dcd6cc",
+                    "surface-tint": "#c2652a",
+                    "outline-variant": "#d8d0c8",
+                    "tertiary": "#8c3c3c",
+                    "on-background": "#3a302a",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#faf5ee",
+                    "on-secondary-container": "#605850",
+                    "primary-container": "#e08850",
+                    "on-primary-fixed-variant": "#8a4518",
+                    "primary-fixed-dim": "#f0a878",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Eb Garamond", "serif"],
+                    "display": ["Eb Garamond", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #faf5ee;
+            font-family: 'Manrope', sans-serif;
+            overflow-x: hidden;
+        }
+        .serif-text { font-family: 'Eb Garamond', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-elevation {
+            box-shadow: 0 2px 16px rgba(58, 48, 42, 0.04);
+        }
+        .input-focus-effect:focus {
+            outline: none;
+            border-color: #c2652a;
+            box-shadow: 0 0 0 2px rgba(194, 101, 42, 0.1);
+        }
+        /* Custom scrollbar for better aesthetic */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #faf5ee; }
+        ::-webkit-scrollbar-thumb { background: #d8d0c8; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background text-on-surface flex items-center justify-center min-h-screen p-4">
+<!-- Background Decorative Elements -->
+<div class="fixed top-[-10%] right-[-5%] w-[400px] h-[400px] bg-primary/5 rounded-full blur-3xl -z-10"></div>
+<div class="fixed bottom-[-10%] left-[-5%] w-[400px] h-[400px] bg-tertiary/5 rounded-full blur-3xl -z-10"></div>
+<main class="w-full max-w-xl">
+<!-- Registration Card -->
+<div class="bg-surface-container-lowest rounded-xl soft-elevation p-8 md:p-12 border border-outline-variant/60 relative overflow-hidden">
+<!-- Brand Anchor / Header -->
+<header class="text-center mb-10">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary-fixed mb-6 overflow-hidden">
+<img alt="سوق الزعيم" class="w-full h-full object-cover" data-alt="A sophisticated golden emblem of a traditional Arab market logo with calligraphy elements, set against a luxurious warm linen background. The lighting is soft and directional, emphasizing the rich texture of the burnt sienna and gold foil accents. The aesthetic is high-end editorial and minimalist, perfectly aligned with a luxury retail brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmBsxwPIG8BMd-GeL9IRZI6t4JNXX4BgG5BwPDZ4rUxzninpHtutxZK9FilFDr2VFwYIU49FsaarZk-nvhLG7p9TMToFME9xBxOEjvvQQy9pxVfRtUEssqMazfyr9M1dSdQZ12ugZH53Laal6IG6ijIq6peelf9xy_sEZ-_xlgxFyFMI6CjcditbFwfSHbkg5RXNRtjbBTEdsUgvb4K-Dv0LSStCh8k1cakuxQiNRIA2bMiCJFuRUvQLm1r-bMNlCnRnKYJCsGirk"/>
+</div>
+<h1 class="serif-text text-4xl font-bold text-primary mb-2">سوق الزعيم</h1>
+<p class="text-on-surface-variant font-medium">إنشاء حساب جديد للبدء بالتسوق</p>
+</header>
+<!-- Registration Form -->
+<form class="space-y-6" id="registrationForm">
+<!-- Full Name -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant" for="fullName">الاسم الكامل</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline">person</span>
+<input class="w-full pr-12 pl-4 py-3 bg-white border border-outline-variant rounded-lg input-focus-effect transition-all text-on-surface" id="fullName" name="fullName" placeholder="أدخل اسمك الكامل" required="" type="text"/>
+</div>
+</div>
+<!-- Phone Number -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant" for="phone">رقم الهاتف</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline" style="font-variation-settings: 'FILL' 0;">call</span>
+<input class="w-full pr-12 pl-4 py-3 bg-white border border-outline-variant rounded-lg input-focus-effect transition-all text-on-surface text-right" dir="ltr" id="phone" name="phone" placeholder="+966 50 000 0000" required="" type="tel"/>
+</div>
+</div>
+<!-- Email -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant" for="email">البريد الإلكتروني</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline">mail</span>
+<input class="w-full pr-12 pl-4 py-3 bg-white border border-outline-variant rounded-lg input-focus-effect transition-all text-on-surface" id="email" name="email" placeholder="example@mail.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant" for="password">كلمة المرور</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline">lock</span>
+<input class="w-full pr-12 pl-12 py-3 bg-white border border-outline-variant rounded-lg input-focus-effect transition-all text-on-surface" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute left-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" onclick="togglePassword()" type="button">
+<span class="material-symbols-outlined" id="passToggleIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Terms & Conditions -->
+<div class="flex items-start gap-3 py-2">
+<div class="flex items-center h-5">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20 bg-white" id="terms" name="terms" required="" type="checkbox"/>
+</div>
+<label class="text-sm text-on-surface-variant leading-relaxed" for="terms">
+                        أوافق على <a class="text-primary font-bold hover:underline" href="#">الشروط والأحكام</a> و <a class="text-primary font-bold hover:underline" href="#">سياسة الخصوصية</a> الخاصة بسوق الزعيم.
+                    </label>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/10 transition-all active:scale-[0.98] flex items-center justify-center gap-2 group" type="submit">
+                    إنشاء حساب
+                    <span class="material-symbols-outlined group-hover:-translate-x-1 transition-transform">arrow_back</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative my-10">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/60"></div>
+</div>
+<div class="relative flex justify-center text-xs">
+<span class="px-4 bg-surface-container-lowest text-outline-variant font-bold">أو سجل عبر</span>
+</div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-3 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors group">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-1.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="text-sm font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors">جوجل</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-3 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors group">
+<svg class="w-5 h-5 text-[#1877F2]" fill="currentColor" viewbox="0 0 24 24">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+</svg>
+<span class="text-sm font-semibold text-on-surface-variant group-hover:text-on-surface transition-colors">فيسبوك</span>
+</button>
+</div>
+<p class="mt-8 text-center text-sm text-on-surface-variant">
+                لديك حساب بالفعل؟ <a class="text-primary font-bold hover:underline transition-all" href="#">تسجيل الدخول</a>
+</p>
+</div>
+<!-- Footer Links -->
+<footer class="mt-8 flex justify-center gap-6 text-xs text-outline font-medium">
+<a class="hover:text-primary transition-colors" href="#">المساعدة</a>
+<a class="hover:text-primary transition-colors" href="#">من نحن</a>
+<a class="hover:text-primary transition-colors" href="#">اتصل بنا</a>
+<span class="text-outline-variant/40">© 2024 سوق الزعيم</span>
+</footer>
+</main>
+<script>
+        function togglePassword() {
+            const passwordInput = document.getElementById('password');
+            const toggleIcon = document.getElementById('passToggleIcon');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.innerText = 'visibility_off';
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.innerText = 'visibility';
+            }
+        }
+
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Animation for visual feedback
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalContent = btn.innerHTML;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">refresh</span> جاري المعالجة...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                alert('تم إنشاء الحساب بنجاح! مرحباً بك في سوق الزعيم.');
+                btn.innerHTML = originalContent;
+                btn.disabled = false;
+            }, 1500);
+        });
+
+        // Add some micro-interactions for input fields
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.querySelector('.material-symbols-outlined').style.color = '#c2652a';
+            });
+            input.addEventListener('blur', () => {
+                if(!input.value) {
+                    input.parentElement.querySelector('.material-symbols-outlined').style.color = '#9a9088';
+                }
+            });
+        });
+    </script>
+</body></html>

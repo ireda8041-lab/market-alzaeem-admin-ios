@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-blucli-skill-md",
+  "name": "blucli",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "BluOS CLI (blu) for discovery, playback, grouping, and volume.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/blucli",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/blucli/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

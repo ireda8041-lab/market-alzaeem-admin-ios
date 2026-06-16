@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-bear-notes-skill-md",
+  "name": "bear-notes",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Create, search, and manage Bear notes via grizzly CLI.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/bear-notes",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/bear-notes/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

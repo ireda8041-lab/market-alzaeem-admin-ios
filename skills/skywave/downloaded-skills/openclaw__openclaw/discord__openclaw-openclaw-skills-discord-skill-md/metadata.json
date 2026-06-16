@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-discord-skill-md",
+  "name": "discord",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Discord message-tool ops: send/read/edit/delete, react, poll, pin, thread, search, presence, media/components.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/discord",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/discord/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

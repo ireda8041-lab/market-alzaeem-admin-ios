@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-feishu-skills-feishu-wiki-skill-md",
+  "name": "feishu-wiki",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Feishu knowledge base navigation. Activate when user mentions knowledge base, wiki, or wiki links.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/feishu/skills/feishu-wiki",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/feishu/skills/feishu-wiki/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

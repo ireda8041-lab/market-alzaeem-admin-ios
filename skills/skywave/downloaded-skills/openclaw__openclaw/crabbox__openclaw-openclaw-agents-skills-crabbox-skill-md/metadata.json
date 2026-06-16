@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-agents-skills-crabbox-skill-md",
+  "name": "crabbox",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Use the Crabbox wrapper for OpenClaw remote validation across Linux, macOS, Windows, and WSL2, including delegated Blacksmith Testbox proof. Report the actual provider and id.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/crabbox",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/.agents/skills/crabbox/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

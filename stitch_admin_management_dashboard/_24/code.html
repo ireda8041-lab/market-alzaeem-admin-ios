@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إتمام الطلب - سوق الزعيم</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e6e0d6",
+                    "secondary-fixed-dim": "#cec6be",
+                    "surface-container-low": "#f6f0e8",
+                    "error": "#c0392b",
+                    "on-secondary-fixed-variant": "#504840",
+                    "tertiary-fixed-dim": "#e8a0a0",
+                    "surface-dim": "#dcd6cc",
+                    "on-tertiary-fixed-variant": "#6e3030",
+                    "primary": "#c2652a",
+                    "on-background": "#3a302a",
+                    "outline": "#9a9088",
+                    "on-primary-container": "#fbe8d8",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#8a4518",
+                    "on-tertiary-fixed": "#2e1515",
+                    "tertiary-container": "#d47070",
+                    "surface-container-high": "#ece6dc",
+                    "secondary-container": "#eae2da",
+                    "on-secondary-fixed": "#2a2420",
+                    "on-surface-variant": "#605850",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#ece6dc",
+                    "on-surface": "#3a302a",
+                    "primary-fixed-dim": "#f0a878",
+                    "tertiary": "#8c3c3c",
+                    "primary-container": "#e08850",
+                    "on-tertiary-container": "#3a2020",
+                    "inverse-primary": "#f0a878",
+                    "on-primary": "#ffffff",
+                    "error-container": "#fce4e0",
+                    "tertiary-fixed": "#fce0e0",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#f2ece4",
+                    "primary-fixed": "#fbe8d8",
+                    "surface": "#faf5ee",
+                    "secondary": "#78706a",
+                    "on-primary-fixed": "#401a08",
+                    "on-error-container": "#7a1a10",
+                    "surface-bright": "#faf5ee",
+                    "outline-variant": "#d8d0c8",
+                    "on-secondary-container": "#605850",
+                    "surface-tint": "#c2652a",
+                    "inverse-surface": "#3a302a",
+                    "background": "#faf5ee",
+                    "secondary-fixed": "#eae2da",
+                    "inverse-on-surface": "#faf5ee"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["EB Garamond", "serif"],
+                    "display": ["EB Garamond", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #faf5ee; color: #3a302a; }
+        .font-headline { font-family: 'EB Garamond', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .step-active { color: #c2652a; font-weight: 700; border-bottom: 2px solid #c2652a; }
+        .custom-shadow { shadow-sm: 0 2px 16px rgba(58, 48, 42, 0.04); }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-40 bg-surface/90 backdrop-blur-md border-b border-outline-variant/60 h-16 flex justify-between items-center px-8 rtl">
+<div class="flex items-center gap-4">
+<span class="font-headline text-xl font-bold text-primary">سوق الزعيم</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-primary border-b-2 border-primary pb-1 font-bold" href="#">الرئيسية</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الطلبات</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">الإعدادات</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 py-12 md:px-8">
+<!-- Checkout Hero -->
+<div class="mb-12">
+<h1 class="font-headline text-5xl font-bold text-on-background mb-4">إتمام الطلب</h1>
+<p class="text-on-surface-variant font-body text-lg">راجع مشترياتك وقم بتأكيد بيانات التوصيل</p>
+</div>
+<!-- Checkout Stepper -->
+<div class="flex items-center justify-between mb-16 max-w-2xl mx-auto overflow-x-auto pb-4 gap-4">
+<div class="flex flex-col items-center gap-2 min-w-fit">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</div>
+<span class="text-sm font-bold text-primary">مراجعة السلة</span>
+</div>
+<div class="flex-1 h-[1px] bg-outline-variant/60 min-w-[20px]"></div>
+<div class="flex flex-col items-center gap-2 min-w-fit">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center">2</div>
+<span class="text-sm text-on-surface-variant">عنوان التوصيل</span>
+</div>
+<div class="flex-1 h-[1px] bg-outline-variant/60 min-w-[20px]"></div>
+<div class="flex flex-col items-center gap-2 min-w-fit">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center">3</div>
+<span class="text-sm text-on-surface-variant">طريقة الدفع</span>
+</div>
+<div class="flex-1 h-[1px] bg-outline-variant/60 min-w-[20px]"></div>
+<div class="flex flex-col items-center gap-2 min-w-fit">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center">4</div>
+<span class="text-sm text-on-surface-variant">التأكيد</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Main Content Area -->
+<div class="lg:col-span-8 space-y-12">
+<!-- Section 1: Cart Review -->
+<section class="space-y-6" id="step-1">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+<h2 class="font-headline text-3xl">مراجعة السلة</h2>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6 border border-outline-variant/30">
+<!-- Cart Item 1 -->
+<div class="flex gap-6 items-center">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A high-quality product photograph of artisanal handmade leather sandals displayed on a warm linen background. The lighting is soft and natural, emphasizing the rich burnt sienna texture of the leather. The overall aesthetic is minimalist and luxurious, fitting the Sahara design system with warm earthy tones and clean composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZS0SG1H9uY6tOLmRaDbrJG7QupF83NgZd_VIIn6AuFtdOhI7lcSbFL4XunU1Ke4Hfn3FsJM7u7EvaQ7rUZzaK63BequMtT8J_fAGeUvlIjY16pP_FYC2Pe5PnK7Y_aCEFyjrdeAlSQkj0OFhaHm_1mopY8_wgikKk4KlW51ycnG0ivagNiVy1ElWodXXP3eWmx7v9y7aayd-LIrk3OFsCKtw_Kp5NJrGvM4ELQVSNVDiER9TTV-58pzlTY-MzRoQ16fzS67saOxU"/>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-lg">صندل جلدي كلاسيكي</h3>
+<p class="text-on-surface-variant text-sm">المقاس: 42 | اللون: بني محروق</p>
+</div>
+<div class="text-left">
+<p class="font-bold text-primary">250.00 ر.س</p>
+<div class="flex items-center gap-3 mt-2">
+<button class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest">-</button>
+<span class="font-bold">1</span>
+<button class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest">+</button>
+</div>
+</div>
+</div>
+<!-- Cart Item 2 -->
+<div class="flex gap-6 items-center pt-6 border-t border-outline-variant/30">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional product shot of a luxury oud perfume bottle crafted from dark wood and gold accents. It sits elegantly on a textured stone surface under warm, golden hour lighting. The atmosphere is sophisticated and curated, featuring soft shadows and a warm color palette of sienna and linen that aligns with the Sahara minimalism style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3i7V5qIoO7X1I0hj5z-salaHq1-7hPQaKDBHX725OYtTORA2Om7bYW1WL2dyZrEK-p8fbuXzE2mQqb9-6B3Q1T3ESnEG9oqWifcz-0mQXOeY4godS8YeLdcIOMgekuJay__sNa0EpgPUrMN52-sPGvlSDn4Ct-649QwRa53NAmusoDctGuSYUBWr7Kw7Y2JrdD8eZmhXw4Kd8_VVGWp9m8NRPPeU3bTtwiDYP1b8s5ztFjVkJtjNmAQ764YpilEY-svXV1vHs1AQ"/>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-lg">عطر العود الملكي</h3>
+<p class="text-on-surface-variant text-sm">الحجم: 100 مل</p>
+</div>
+<div class="text-left">
+<p class="font-bold text-primary">480.00 ر.س</p>
+<div class="flex items-center gap-3 mt-2">
+<button class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest">-</button>
+<span class="font-bold">2</span>
+<button class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest">+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Delivery Address -->
+<section class="space-y-6" id="step-2">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<h2 class="font-headline text-3xl">عنوان التوصيل</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<label class="relative cursor-pointer group">
+<input checked="" class="peer sr-only" name="address" type="radio"/>
+<div class="p-6 rounded-xl border border-outline-variant/60 bg-surface peer-checked:border-primary peer-checked:ring-1 peer-checked:ring-primary transition-all group-hover:bg-surface-container-low">
+<div class="flex justify-between items-start mb-4">
+<span class="font-bold text-lg">المنزل</span>
+<span class="material-symbols-outlined text-primary opacity-0 peer-checked:opacity-100">check_circle</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed">شارع التحلية، حي العليا<br/>الرياض، المملكة العربية السعودية</p>
+<p class="mt-4 text-sm font-bold text-on-surface">+966 50 123 4567</p>
+</div>
+</label>
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="address" type="radio"/>
+<div class="p-6 rounded-xl border border-outline-variant/60 bg-surface peer-checked:border-primary peer-checked:ring-1 peer-checked:ring-primary transition-all group-hover:bg-surface-container-low">
+<div class="flex justify-between items-start mb-4">
+<span class="font-bold text-lg">المكتب</span>
+<span class="material-symbols-outlined text-primary opacity-0 peer-checked:opacity-100">check_circle</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed">طريق الملك فهد، برج الفيصلية<br/>الرياض، المملكة العربية السعودية</p>
+<p class="mt-4 text-sm font-bold text-on-surface">+966 55 987 6543</p>
+</div>
+</label>
+<button class="flex flex-col items-center justify-center p-6 rounded-xl border-2 border-dashed border-outline-variant/60 hover:border-primary hover:bg-surface-container-low transition-all gap-2 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-3xl">add_location_alt</span>
+<span class="font-bold">إضافة عنوان جديد</span>
+</button>
+</div>
+</section>
+<!-- Section 3: Payment Method -->
+<section class="space-y-6" id="step-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">payments</span>
+<h2 class="font-headline text-3xl">طريقة الدفع</h2>
+</div>
+<div class="space-y-4">
+<label class="flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-outline-variant/30 cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<input checked="" class="w-5 h-5 text-primary focus:ring-primary" name="payment" type="radio"/>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">credit_card</span>
+<span class="font-bold">بطاقة ائتمان (مدى / فيزا)</span>
+</div>
+</div>
+<div class="flex gap-2">
+<div class="w-10 h-6 bg-white rounded border border-outline-variant/30 flex items-center justify-center text-[8px] font-bold">VISA</div>
+<div class="w-10 h-6 bg-white rounded border border-outline-variant/30 flex items-center justify-center text-[8px] font-bold">Mada</div>
+</div>
+</label>
+<label class="flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-outline-variant/30 cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<input class="w-5 h-5 text-primary focus:ring-primary" name="payment" type="radio"/>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">account_balance_wallet</span>
+<span class="font-bold">الدفع عند الاستلام</span>
+</div>
+</div>
+<span class="text-sm text-tertiary font-medium">+15 ر.س رسوم إضافية</span>
+</label>
+<label class="flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-outline-variant/30 cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<input class="w-5 h-5 text-primary focus:ring-primary" name="payment" type="radio"/>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">ios</span>
+<span class="font-bold">Apple Pay</span>
+</div>
+</div>
+</label>
+</div>
+</section>
+</div>
+<!-- Sidebar: Order Summary -->
+<div class="lg:col-span-4">
+<div class="sticky top-24 space-y-8">
+<div class="bg-surface-container-high p-8 rounded-2xl shadow-sm border border-outline-variant/40">
+<h3 class="font-headline text-3xl mb-8">ملخص الطلب</h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-on-surface-variant">
+<span>المجموع الفرعي</span>
+<span>1,210.00 ر.س</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>رسوم التوصيل</span>
+<span class="text-primary font-bold">مجاني</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>ضريبة القيمة المضافة (15%)</span>
+<span>181.50 ر.س</span>
+</div>
+</div>
+<div class="border-t border-outline-variant/60 pt-6 mb-8">
+<div class="flex justify-between items-center">
+<span class="font-bold text-xl">الإجمالي</span>
+<span class="font-headline text-3xl text-primary font-bold">1,391.50 ر.س</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="relative">
+<input class="w-full bg-white border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" placeholder="كود الخصم" type="text"/>
+<button class="absolute left-2 top-2 bottom-2 bg-on-background text-white px-4 rounded-md text-sm font-bold hover:bg-primary transition-colors">تطبيق</button>
+</div>
+<button class="w-full bg-primary text-white py-5 rounded-lg font-bold text-lg hover:bg-primary-container hover:text-on-primary-fixed-variant transition-all transform active:scale-95 duration-150">
+                                تأكيد وطلب الشراء
+                            </button>
+<p class="text-[11px] text-center text-on-surface-variant px-4">
+                                بضغطك على تأكيد الشراء، فأنت توافق على <a class="underline" href="#">الشروط والأحكام</a> و <a class="underline" href="#">سياسة الخصوصية</a> الخاصة بسوق الزعيم.
+                            </p>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-3 gap-4 text-center px-4">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="text-[10px] font-bold">دفع آمن 100%</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="text-[10px] font-bold">توصيل سريع</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">recycling</span>
+<span class="text-[10px] font-bold">إرجاع سهل</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Space -->
+<footer class="mt-20 border-t border-outline-variant/40 py-12 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline text-2xl font-bold text-primary">سوق الزعيم</span>
+<p class="text-on-surface-variant text-sm">الأصالة في كل تفصيلة. منذ 1995.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#">سياسة الإرجاع</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#">الأسئلة الشائعة</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#">تواصل معنا</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary/10 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-on-surface-variant">share</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary/10 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-on-surface-variant">mail</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Micro-interaction for stepper
+        document.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                const parent = e.target.closest('label');
+                if(parent) {
+                    parent.classList.add('scale-98');
+                    setTimeout(() => parent.classList.remove('scale-98'), 150);
+                }
+            });
+        });
+    </script>
+</body></html>

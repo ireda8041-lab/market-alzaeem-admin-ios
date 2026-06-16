@@ -1,0 +1,30 @@
+{
+  "name": "سوق الزعيم - Al Zaeem Market",
+  "short_name": "الزعيم",
+  "description": "نظام إدارة سوبر ماركت متكامل - B2C & B2B e-commerce platform with inventory management, and delivery tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#c2652a",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar-EG",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icons/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-384x384.png", "sizes": "384x384", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "scope": "/",
+  "id": "/?source=pwa",
+  "categories": ["business", "shopping", "food", "grocery"],
+  "screenshots": [],
+  "shortcuts": [
+    { "name": "لوحة التحكم", "short_name": "الرئيسية", "description": "عرض لوحة التحكم", "url": "/dashboard" },
+    { "name": "الطلبات", "short_name": "الطلبات", "description": "إدارة الطلبات", "url": "/dashboard/orders" },
+    { "name": "المخزون", "short_name": "المخزون", "description": "إدارة المخزون", "url": "/dashboard/inventory" },
+    { "name": "المنتجات", "short_name": "المنتجات", "description": "تصفح المنتجات", "url": "/products" },
+    { "name": "السلة", "short_name": "السلة", "description": "عرض السلة", "url": "/cart" },
+    { "name": "طلباتي", "short_name": "طلباتي", "description": "تتبع طلباتك", "url": "/orders" }
+  ]
+}

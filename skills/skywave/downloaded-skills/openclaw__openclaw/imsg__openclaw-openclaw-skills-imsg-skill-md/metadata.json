@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-imsg-skill-md",
+  "name": "imsg",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "iMessage/SMS CLI for listing chats, history, and sending messages via Messages.app.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/imsg",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/imsg/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

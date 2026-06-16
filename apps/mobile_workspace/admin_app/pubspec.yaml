@@ -1,0 +1,38 @@
+name: admin_app
+description: Market Al Zaeem Admin Mobile App - Branch management & order alerts
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  core_package:
+    path: ../core_package
+  flutter_riverpod: ^2.6.1
+  firebase_messaging: ^15.2.0
+  firebase_core: ^3.11.0
+  flutter_local_notifications: ^18.0.1
+  audioplayers: ^6.4.0
+  url_launcher: ^6.3.1
+  intl: ^0.20.2
+  cached_network_image: ^3.4.1
+  connectivity_plus: ^6.1.4
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/images/
+    - assets/icons/

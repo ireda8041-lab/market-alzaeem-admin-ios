@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-memory-wiki-skills-obsidian-vault-maintainer-skill-md",
+  "name": "obsidian-vault-maintainer",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Maintain an Obsidian-friendly memory wiki vault with wikilinks, frontmatter, and official Obsidian CLI awareness.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/memory-wiki/skills/obsidian-vault-maintainer",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/memory-wiki/skills/obsidian-vault-maintainer/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

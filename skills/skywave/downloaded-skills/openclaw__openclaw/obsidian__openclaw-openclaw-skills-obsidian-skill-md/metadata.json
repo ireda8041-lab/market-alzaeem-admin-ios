@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-obsidian-skill-md",
+  "name": "obsidian",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Work with Obsidian vaults using the official obsidian CLI: read/search/create/edit notes, tasks, links, properties, plugins.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/obsidian",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/obsidian/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>سوق الزعيم - قائمة العملاء</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;700&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#605850",
+                    "inverse-primary": "#f0a878",
+                    "primary-container": "#e08850",
+                    "surface-tint": "#c2652a",
+                    "error": "#c0392b",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#faf5ee",
+                    "tertiary-fixed-dim": "#e8a0a0",
+                    "on-secondary-fixed-variant": "#504840",
+                    "on-primary-fixed": "#401a08",
+                    "on-surface": "#3a302a",
+                    "on-primary-container": "#fbe8d8",
+                    "outline": "#9a9088",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#8a4518",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#faf5ee",
+                    "on-tertiary-container": "#3a2020",
+                    "on-secondary-fixed": "#2a2420",
+                    "tertiary": "#8c3c3c",
+                    "inverse-surface": "#3a302a",
+                    "primary-fixed": "#fbe8d8",
+                    "surface-container": "#f2ece4",
+                    "surface-container-high": "#ece6dc",
+                    "on-background": "#3a302a",
+                    "surface-bright": "#faf5ee",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#605850",
+                    "surface-container-highest": "#e6e0d6",
+                    "background": "#faf5ee",
+                    "secondary-fixed-dim": "#cec6be",
+                    "on-tertiary-fixed": "#2e1515",
+                    "on-error-container": "#7a1a10",
+                    "secondary-fixed": "#eae2da",
+                    "surface-container-low": "#f6f0e8",
+                    "on-tertiary-fixed-variant": "#6e3030",
+                    "on-error": "#ffffff",
+                    "secondary": "#78706a",
+                    "primary-fixed-dim": "#f0a878",
+                    "primary": "#c2652a",
+                    "tertiary-fixed": "#fce0e0",
+                    "outline-variant": "#d8d0c8",
+                    "error-container": "#fce4e0",
+                    "surface-dim": "#dcd6cc",
+                    "surface-variant": "#ece6dc",
+                    "tertiary-container": "#d47070",
+                    "secondary-container": "#eae2da"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["EB Garamond", "serif"],
+                    "display": ["EB Garamond", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-headline { font-family: 'EB Garamond', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d8d0c8; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar (Shared Component) -->
+<aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low border-l border-outline-variant/60 flex flex-col rtl shadow-sm z-50">
+<div class="p-8 pb-4">
+<div class="flex items-center gap-4 mb-2">
+<div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-white shadow-lg overflow-hidden">
+<img alt="Market Al Zaeem Logo" data-alt="A stylized minimalist geometric logo for an upscale Arabian market brand. The logo uses warm sienna and gold tones against a cream background, reflecting a luxurious and modern Middle Eastern aesthetic. Professional lighting and sharp vector lines convey reliability and premium quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACed3FXUO8FGD8qjBe6Rsv_GmUHnrFYjFqXOTldP9DoK3abTRfwmxoMf867STX-UCi3suiTvKtPtXonzeIbG72ILpoJWqmNnVLk1nAxJS6ghh0ykzgJ4UEdrxLRJ7HsOuASYRiWg7F1r3UYXN1_4Mq8g_C4wZWyM6wyI_xeQDrAhijtsWnKcwYAlBdZNeW3o5y-BAsw8VjKmDLVKB4fyUdRj4eKjXyqP2GiVBuJ_9evhdUHyilrrlkLozcxXQvNm90s5JGeee3KsI"/>
+</div>
+<div>
+<h1 class="font-headline text-2xl font-bold text-primary leading-none">سوق الزعيم</h1>
+<p class="text-xs text-on-surface-variant mt-1 font-medium">لوحة الإدارة</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 py-6 overflow-y-auto space-y-1">
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="dashboard">dashboard</span>
+<span class="font-medium text-[15px]">الرئيسية</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-medium text-[15px]">المبيعات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="inventory_2">inventory_2</span>
+<span class="font-medium text-[15px]">المنتجات</span>
+</a>
+<a class="bg-primary-container text-on-primary-container font-bold flex items-center gap-3 px-4 py-3 rounded-lg shadow-sm" href="#">
+<span class="material-symbols-outlined" data-icon="groups" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-medium text-[15px]">العملاء</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="settings_accessibility">settings_accessibility</span>
+<span class="font-medium text-[15px]">العمليات</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="campaign">campaign</span>
+<span class="font-medium text-[15px]">التسويق</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="analytics">analytics</span>
+<span class="font-medium text-[15px]">التقارير</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary flex items-center gap-3 px-4 py-3 transition-colors hover:bg-surface-container-high rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="settings">settings</span>
+<span class="font-medium text-[15px]">النظام</span>
+</a>
+</nav>
+<div class="p-6">
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/20 hover:scale-[0.98] transition-all">
+<span class="material-symbols-outlined">add</span>
+<span>إضافة منتج جديد</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="mr-72 min-h-screen">
+<!-- TopAppBar (Shared Component) -->
+<header class="sticky top-0 w-full z-40 bg-surface/90 backdrop-blur-md border-b border-outline-variant/60 h-16 flex justify-between items-center px-8 rtl">
+<div class="flex items-center gap-6">
+<h2 class="font-headline text-xl font-bold text-primary">سوق الزعيم</h2>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-sm font-medium" href="#">الرئيسية</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-sm font-medium" href="#">الطلبات</a>
+<a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-sm font-medium" href="#">الإعدادات</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative group">
+<input class="bg-surface-container-high border-none rounded-full px-10 py-1.5 text-sm w-64 focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-on-surface-variant/50" placeholder="بحث عام..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg" data-icon="search">search</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2 text-on-surface-variant transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full border-2 border-surface"></span>
+</button>
+<button class="hover:bg-surface-container-highest/50 rounded-full p-2 text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant/60 mx-1"></div>
+<button class="flex items-center gap-2 hover:bg-surface-container-highest/50 rounded-full pl-3 pr-1 py-1 transition-all group">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img alt="User Profile" data-alt="A professional portrait of a business manager for a high-end platform. The style is clean, modern, and high-key with soft studio lighting. The person wears business casual attire in a warm, sophisticated setting that complements the earthy tones of the Sahara design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRXfOg05tEOdiWez44UntV31Uhwu88R_ehf__bUjDGzJWPmCP8eHvpnFgyKPBcGrvtia4nN6lnLOOocMXedv8mnkPadE6rucbSFh0stHODkfMCG2u4iM_u6MPbohw1ojPXRrGaUYvyOrnN-IQ7qa2ZArC5Guz3Tvw2cOrCsIXuSPH5Y0bgjT7Bd-uhLzNcMR3DWFs5VlEyKA4mQ1hIwekgEiHNL1dOjsO9CCC_gFT8Cv-sjymBXeL1oUj5P5hKOGNWbXyawOQgMe4"/>
+</div>
+<span class="text-sm font-bold group-hover:text-primary transition-colors">أحمد الزعيم</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Content Body -->
+<div class="p-8 space-y-8">
+<!-- Page Header -->
+<div class="flex items-end justify-between">
+<div class="space-y-1">
+<h3 class="font-headline text-4xl font-bold text-on-surface">العملاء</h3>
+<p class="text-on-surface-variant font-medium">إدارة وتحليل بيانات قاعدة عملاء سوق الزعيم</p>
+</div>
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-high text-on-surface font-bold rounded-xl border border-outline-variant hover:bg-surface-container-highest transition-all group shadow-sm">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform" data-icon="ios_share">ios_share</span>
+<span>تصدير CSV</span>
+</button>
+</div>
+<!-- Bento Filter Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-4">
+<div class="lg:col-span-2 bg-surface-container-low p-6 rounded-2xl border border-outline-variant/40 space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant/60 px-1">البحث السريع</label>
+<div class="relative">
+<input class="w-full bg-surface border-outline-variant/60 rounded-xl px-12 py-3.5 focus:border-primary focus:ring-4 focus:ring-primary/5 transition-all text-sm" placeholder="ابحث بالاسم، البريد الإلكتروني أو رقم الهاتف..." type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-primary" data-icon="person_search">person_search</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/40 space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant/60 px-1">نوع العميل</label>
+<select class="w-full bg-surface border-outline-variant/60 rounded-xl px-4 py-3.5 focus:border-primary focus:ring-4 focus:ring-primary/5 transition-all text-sm appearance-none">
+<option>الكل</option>
+<option>B2C (أفراد)</option>
+<option>B2B (شركات)</option>
+</select>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/40 space-y-4">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant/60 px-1">حالة الحساب</label>
+<select class="w-full bg-surface border-outline-variant/60 rounded-xl px-4 py-3.5 focus:border-primary focus:ring-4 focus:ring-primary/5 transition-all text-sm appearance-none">
+<option>جميع الحالات</option>
+<option>نشط</option>
+<option>غير نشط</option>
+<option>محظور</option>
+</select>
+</div>
+</div>
+<!-- Table Section -->
+<div class="bg-surface-container-lowest rounded-3xl border border-outline-variant/40 shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-right">
+<thead>
+<tr class="border-b border-outline-variant/40 bg-surface-container-low/50">
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant">العميل</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant">رقم الهاتف</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant text-center">النوع</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant text-center">الطلبات</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant">إجمالي الإنفاق</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant">آخر طلب</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant">الحالة</th>
+<th class="px-6 py-5 text-sm font-bold text-on-surface-variant text-left">إجراءات</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">ع</div>
+<div>
+<p class="font-bold text-on-surface">عبدالله التميمي</p>
+<p class="text-xs text-on-surface-variant">abdullah@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-sm tabular-nums">050XXXXX12</td>
+<td class="px-6 py-5 text-center">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-secondary-container text-on-secondary-container">B2C</span>
+</td>
+<td class="px-6 py-5 text-center font-medium">24</td>
+<td class="px-6 py-5 font-bold text-primary tabular-nums">12,450 ر.س</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">2023/12/20</td>
+<td class="px-6 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold text-emerald-600">
+<span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+                                        نشط
+                                    </span>
+</td>
+<td class="px-6 py-5 text-left">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors" title="عرض الملف">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 hover:bg-tertiary/10 text-tertiary rounded-lg transition-colors" title="تحويل لـ B2B">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary font-bold">م</div>
+<div>
+<p class="font-bold text-on-surface">مؤسسة الأفق للتوريد</p>
+<p class="text-xs text-on-surface-variant">contact@alofouq.sa</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-sm tabular-nums">011XXXXX88</td>
+<td class="px-6 py-5 text-center">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-primary text-on-primary">B2B</span>
+</td>
+<td class="px-6 py-5 text-center font-medium">156</td>
+<td class="px-6 py-5 font-bold text-primary tabular-nums">285,900 ر.س</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">2023/12/24</td>
+<td class="px-6 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold text-emerald-600">
+<span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                                        نشط
+                                    </span>
+</td>
+<td class="px-6 py-5 text-left">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 text-on-surface-variant/40 cursor-not-allowed">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-on-surface-variant/10 flex items-center justify-center text-on-surface-variant font-bold">س</div>
+<div>
+<p class="font-bold text-on-surface">سارة الغامدي</p>
+<p class="text-xs text-on-surface-variant">sara.g@provider.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-sm tabular-nums">055XXXXX44</td>
+<td class="px-6 py-5 text-center">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-secondary-container text-on-secondary-container">B2C</span>
+</td>
+<td class="px-6 py-5 text-center font-medium">3</td>
+<td class="px-6 py-5 font-bold text-primary tabular-nums">840 ر.س</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">2023/10/12</td>
+<td class="px-6 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold text-on-surface-variant/60">
+<span class="w-2 h-2 rounded-full bg-on-surface-variant/40"></span>
+                                        غير نشط
+                                    </span>
+</td>
+<td class="px-6 py-5 text-left">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 hover:bg-tertiary/10 text-tertiary rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">ف</div>
+<div>
+<p class="font-bold text-on-surface">فهد السبيعي</p>
+<p class="text-xs text-on-surface-variant">f.subaie@mail.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-sm tabular-nums">059XXXXX77</td>
+<td class="px-6 py-5 text-center">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-secondary-container text-on-secondary-container">B2C</span>
+</td>
+<td class="px-6 py-5 text-center font-medium">12</td>
+<td class="px-6 py-5 font-bold text-primary tabular-nums">5,200 ر.س</td>
+<td class="px-6 py-5 text-sm text-on-surface-variant">2023/12/25</td>
+<td class="px-6 py-5">
+<span class="flex items-center gap-1.5 text-xs font-bold text-emerald-600">
+<span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+                                        نشط
+                                    </span>
+</td>
+<td class="px-6 py-5 text-left">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-primary/10 text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+<button class="p-2 hover:bg-tertiary/10 text-tertiary rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-6 border-t border-outline-variant/40 bg-surface-container-low/30 flex justify-between items-center">
+<p class="text-sm text-on-surface-variant">عرض <span class="font-bold text-on-surface">1-4</span> من أصل <span class="font-bold text-on-surface">1,248</span> عميل</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-lg border border-outline-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-10 h-10 rounded-lg bg-primary text-on-primary font-bold shadow-sm">1</button>
+<button class="w-10 h-10 rounded-lg border border-outline-variant flex items-center justify-center hover:bg-surface-container-high transition-colors font-medium">2</button>
+<button class="w-10 h-10 rounded-lg border border-outline-variant flex items-center justify-center hover:bg-surface-container-high transition-colors font-medium">3</button>
+<button class="w-10 h-10 rounded-lg border border-outline-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Insight Cards (Minimalist/Sahara Style) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+<div class="bg-primary/5 p-6 rounded-3xl border border-primary/10 relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-primary text-sm font-bold mb-1">النمو الشهري</p>
+<h4 class="text-3xl font-headline font-bold text-on-surface">+12.5%</h4>
+<p class="text-xs text-on-surface-variant mt-2">زيادة في عدد العملاء الجدد مقارنة بالشهر السابق</p>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -left-4 text-primary/10 text-8xl transition-transform group-hover:scale-110" data-icon="trending_up">trending_up</span>
+</div>
+<div class="bg-surface-container-high p-6 rounded-3xl border border-outline-variant/40 relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-on-surface-variant text-sm font-bold mb-1">متوسط قيمة الطلب</p>
+<h4 class="text-3xl font-headline font-bold text-on-surface">420 ر.س</h4>
+<p class="text-xs text-on-surface-variant mt-2">تحسن بنسبة 5% في متوسط سلة المشتريات</p>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -left-4 text-on-surface-variant/5 text-8xl transition-transform group-hover:scale-110" data-icon="payments">payments</span>
+</div>
+<div class="bg-surface-container-high p-6 rounded-3xl border border-outline-variant/40 relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-on-surface-variant text-sm font-bold mb-1">نسبة الولاء</p>
+<h4 class="text-3xl font-headline font-bold text-on-surface">68%</h4>
+<p class="text-xs text-on-surface-variant mt-2">عملاء قاموا بأكثر من عملية شراء واحدة</p>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -left-4 text-on-surface-variant/5 text-8xl transition-transform group-hover:scale-110" data-icon="loyalty">loyalty</span>
+</div>
+</div>
+</div>
+</main>
+<script>
+        // Simple ripple effect for buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                this.style.transform = 'scale(0.97)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 100);
+            });
+        });
+
+        // Hover effect for table rows
+        const rows = document.querySelectorAll('tbody tr');
+        rows.forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                row.querySelector('.opacity-0')?.classList.remove('opacity-0');
+            });
+            row.addEventListener('mouseleave', () => {
+                row.querySelector('.opacity-0')?.classList.add('opacity-0');
+            });
+        });
+    </script>
+</body></html>

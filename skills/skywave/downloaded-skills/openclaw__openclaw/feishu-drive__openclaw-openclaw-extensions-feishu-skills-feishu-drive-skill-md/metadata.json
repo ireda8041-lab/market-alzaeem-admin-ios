@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-feishu-skills-feishu-drive-skill-md",
+  "name": "feishu-drive",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/feishu/skills/feishu-drive",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/feishu/skills/feishu-drive/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

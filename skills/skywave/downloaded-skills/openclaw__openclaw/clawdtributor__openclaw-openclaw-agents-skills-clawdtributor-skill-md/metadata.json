@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-agents-skills-clawdtributor-skill-md",
+  "name": "clawdtributor",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Use for OpenClaw clawtributors PR/issue triage: Discrawl discovery, live-open rechecks, deep review, topic grouping, and compact @handle/LOC/type/blast/verification summaries.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/clawdtributor",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/.agents/skills/clawdtributor/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

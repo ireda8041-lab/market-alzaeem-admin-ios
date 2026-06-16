@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-blogwatcher-skill-md",
+  "name": "blogwatcher",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/blogwatcher",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/blogwatcher/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

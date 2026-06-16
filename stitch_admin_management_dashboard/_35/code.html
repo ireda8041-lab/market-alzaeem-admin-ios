@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>استعادة كلمة المرور | سوق الزعيم</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Eb+Garamond:wght@400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#e8a0a0",
+                    "primary-fixed": "#fbe8d8",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed-variant": "#504840",
+                    "tertiary-fixed": "#fce0e0",
+                    "surface-container": "#f2ece4",
+                    "on-secondary-fixed": "#2a2420",
+                    "on-surface-variant": "#605850",
+                    "on-error-container": "#7a1a10",
+                    "primary": "#c2652a",
+                    "secondary": "#78706a",
+                    "background": "#faf5ee",
+                    "secondary-container": "#eae2da",
+                    "secondary-fixed": "#eae2da",
+                    "on-tertiary-fixed-variant": "#6e3030",
+                    "secondary-fixed-dim": "#cec6be",
+                    "surface-container-highest": "#e6e0d6",
+                    "outline": "#9a9088",
+                    "inverse-surface": "#3a302a",
+                    "on-tertiary-container": "#3a2020",
+                    "on-primary-fixed": "#401a08",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#fbe8d8",
+                    "surface-container-high": "#ece6dc",
+                    "surface": "#faf5ee",
+                    "inverse-primary": "#f0a878",
+                    "inverse-on-surface": "#faf5ee",
+                    "surface-container-low": "#f6f0e8",
+                    "on-surface": "#3a302a",
+                    "error-container": "#fce4e0",
+                    "on-tertiary-fixed": "#2e1515",
+                    "surface-variant": "#ece6dc",
+                    "error": "#c0392b",
+                    "tertiary-container": "#d47070",
+                    "surface-dim": "#dcd6cc",
+                    "surface-tint": "#c2652a",
+                    "outline-variant": "#d8d0c8",
+                    "tertiary": "#8c3c3c",
+                    "on-background": "#3a302a",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#faf5ee",
+                    "on-secondary-container": "#605850",
+                    "primary-container": "#e08850",
+                    "on-primary-fixed-variant": "#8a4518",
+                    "primary-fixed-dim": "#f0a878",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Eb Garamond"],
+                    "display": ["Eb Garamond"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #faf5ee;
+            font-family: 'Manrope', sans-serif;
+            color: #3a302a;
+            -webkit-font-smoothing: antialiased;
+        }
+        .headline-serif {
+            font-family: 'Eb Garamond', serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .input-focus-ring:focus {
+            outline: none;
+            border-color: #c2652a;
+            box-shadow: 0 0 0 2px rgba(194, 101, 42, 0.1);
+        }
+        .soft-shadow {
+            box-shadow: 0 2px 16px rgba(58, 48, 42, 0.04);
+        }
+        .arabic-tracking {
+            letter-spacing: 0;
+        }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex flex-col items-center justify-center p-6">
+<!-- Top Navigation Suppression: As per rules, navigation is suppressed for transactional pages -->
+<main class="w-full max-w-md animate-fade-in">
+<!-- Brand Identity Section -->
+<div class="text-center mb-10">
+<div class="inline-flex items-center justify-center w-16 h-16 bg-surface-container-high rounded-full mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="lock_reset">lock_reset</span>
+</div>
+<h1 class="headline-serif text-4xl font-bold text-primary mb-2">سوق الزعيم</h1>
+<p class="text-on-surface-variant font-body">استعادة الوصول إلى حسابك</p>
+</div>
+<!-- Form Card -->
+<div class="bg-surface-container-low p-8 md:p-10 rounded-xl soft-shadow border border-outline-variant/60">
+<header class="mb-8">
+<h2 class="headline-serif text-2xl font-semibold mb-3">نسيت كلمة المرور؟</h2>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                    أدخل البريد الإلكتروني أو رقم الهاتف المرتبط بحسابك. سنقوم بإرسال رابط أو رمز للتحقق لإعادة تعيين كلمة المرور الخاصة بك.
+                </p>
+</header>
+<form class="space-y-6" id="forgotPasswordForm">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface" for="identifier">البريد الإلكتروني أو رقم الهاتف</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline" data-icon="mail">mail</span>
+<input class="w-full pr-12 pl-4 py-4 bg-surface-container-lowest border border-outline-variant rounded-lg font-body text-on-surface placeholder:text-outline/60 input-focus-ring transition-all" id="identifier" name="identifier" placeholder="example@domain.com" required="" type="text"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-all active:scale-[0.98] duration-150 flex items-center justify-center gap-2" type="submit">
+                    إرسال تعليمات الاستعادة
+                    <span class="material-symbols-outlined text-lg" data-icon="arrow_back">arrow_back</span>
+</button>
+</form>
+<div class="mt-8 pt-6 border-t border-outline-variant/40 text-center">
+<a class="text-on-surface-variant hover:text-primary text-sm font-semibold transition-colors flex items-center justify-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-sm group-hover:-translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+                    العودة لتسجيل الدخول
+                </a>
+</div>
+</div>
+<!-- Supportive Visual Element -->
+<div class="mt-12 opacity-80 grid grid-cols-1 gap-6">
+<div class="relative h-48 rounded-xl overflow-hidden soft-shadow">
+<img alt="Authentic atmosphere" class="w-full h-full object-cover" data-alt="A warm and inviting minimalist cafe interior in the Middle East with sunlight filtering through large windows onto textured linen surfaces and wooden furniture. The atmosphere is calm and serene, reflecting a high-end Sahara luxury aesthetic with a palette of burnt sienna, warm linen, and soft shadows. High-quality editorial photography with natural lighting and a sense of sophisticated simplicity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZnyE1wRU4kDOpyZC81cXVahidbevKsj_DC6TM9ULNr1JUIpi3m1_R1XkPRNG6lxzh0MBFH4AP12yQt_YcEzBnfo9M-kTQ7wTG_lo519VBqNq-BI55ABd-ZSqi9yHuC_Owm-lu27eW-rfhh8onYzy0eEgM4u89k1WNU8GoO06MVAMyXUZXGciA6rTQlq5MbvuUiWx9VMQIcGM8rMFZeKMKUo4a-c6gFhEl8KdQvojOVK2ZVP7goqNh7fXEWVeg_0Gq1_DZwjhfzXc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+</div>
+</div>
+<footer class="mt-12 text-center text-xs text-outline font-body">
+            © 2024 سوق الزعيم. جميع الحقوق محفوظة.
+        </footer>
+</main>
+<script>
+        document.getElementById('forgotPasswordForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            // Interaction Feedback
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span> جاري الإرسال...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span> تم الإرسال بنجاح';
+                btn.classList.replace('bg-primary', 'bg-tertiary');
+                
+                // Optional: Show success state
+                const identifierValue = document.getElementById('identifier').value;
+                console.log('Reset link sent to:', identifierValue);
+                
+                setTimeout(() => {
+                    alert('تم إرسال رابط استعادة كلمة المرور إلى: ' + identifierValue);
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                    btn.classList.replace('bg-tertiary', 'bg-primary');
+                }, 1000);
+            }, 1500);
+        });
+
+        // Atmospheric micro-interaction for the card
+        const card = document.querySelector('.bg-surface-container-low');
+        document.addEventListener('mousemove', (e) => {
+            const x = (window.innerWidth / 2 - e.pageX) / 50;
+            const y = (window.innerHeight / 2 - e.pageY) / 50;
+            card.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+        });
+    </script>
+</body></html>

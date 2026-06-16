@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-browser-skills-browser-automation-skill-md",
+  "name": "browser-automation",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Use when controlling web pages with the OpenClaw browser tool, especially multi-step flows, login checks, tab management, or recovery from stale refs/timeouts.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/browser/skills/browser-automation",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/browser/skills/browser-automation/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

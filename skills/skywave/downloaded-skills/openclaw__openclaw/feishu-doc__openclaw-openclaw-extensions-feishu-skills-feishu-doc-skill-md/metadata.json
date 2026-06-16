@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-extensions-feishu-skills-feishu-doc-skill-md",
+  "name": "feishu-doc",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Feishu document read/write operations. Activate when user mentions Feishu docs, cloud docs, or docx links.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/extensions/feishu/skills/feishu-doc",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/extensions/feishu/skills/feishu-doc/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

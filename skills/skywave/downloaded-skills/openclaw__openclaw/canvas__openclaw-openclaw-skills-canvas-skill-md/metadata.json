@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-canvas-skill-md",
+  "name": "canvas",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Present HTML on connected OpenClaw node canvases, navigate/eval/snapshot, and debug canvas host URLs.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/canvas",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/canvas/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}

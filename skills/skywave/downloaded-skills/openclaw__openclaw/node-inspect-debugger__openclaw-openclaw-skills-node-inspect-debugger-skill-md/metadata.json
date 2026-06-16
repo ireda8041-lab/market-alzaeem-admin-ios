@@ -1,0 +1,12 @@
+{
+  "id": "openclaw-openclaw-skills-node-inspect-debugger-skill-md",
+  "name": "node-inspect-debugger",
+  "author": "openclaw",
+  "repo": "openclaw/openclaw",
+  "stars": 374163,
+  "description": "Debug Node.js with node inspect, --inspect, breakpoints, CDP, heap, and CPU profiles.",
+  "github_url": "https://github.com/openclaw/openclaw/tree/main/skills/node-inspect-debugger",
+  "raw_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/skills/node-inspect-debugger/SKILL.md",
+  "path": "SKILL.md",
+  "branch": "main"
+}
