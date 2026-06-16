@@ -9,6 +9,15 @@ on:
     branches: [main, master]
     paths:
       - "apps/mobile_workspace/**"
+  workflow_dispatch:
+    inputs:
+      build_type:
+        description: 'Build type: admin or customer'
+        required: true
+        type: choice
+        options:
+          - admin
+          - customer
 
 jobs:
   analyze:
@@ -62,19 +71,93 @@ jobs:
         run: melos bootstrap
 
       - name: Build admin APK
-        run: cd admin_app && flutter build apk --debug
+        if: github.event.inputs.build_type == 'admin' || github.event_name == 'push'
+        run: cd admin_app && flutter pub get && flutter build apk --debug
 
       - name: Build customer APK
-        run: cd customer_app && flutter build apk --debug
+        if: github.event.inputs.build_type == 'customer' || github.event_name == 'push'
+        run: cd customer_app && flutter pub get && flutter build apk --debug
 
       - name: Upload admin APK
+        if: github.event.inputs.build_type == 'admin' || github.event_name == 'push'
         uses: actions/upload-artifact@v4
         with:
           name: admin-app-debug
           path: apps/mobile_workspace/admin_app/build/app/outputs/flutter-apk/*.apk
 
       - name: Upload customer APK
+        if: github.event.inputs.build_type == 'customer' || github.event_name == 'push'
         uses: actions/upload-artifact@v4
         with:
           name: customer-app-debug
           path: apps/mobile_workspace/customer_app/build/app/outputs/flutter-apk/*.apk
+
+  build-ios:
+    name: Build iOS IPA
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: apps/mobile_workspace
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.29.x
+
+      - name: Install Melos
+        run: dart pub global activate melos
+
+      - name: Bootstrap workspace
+        run: melos bootstrap
+
+      - name: Build admin IPA
+        if: github.event.inputs.build_type == 'admin' || github.event_name == 'push'
+        run: cd admin_app && flutter pub get && flutter build ios --debug --no-codesign
+
+      - name: Build customer IPA
+        if: github.event.inputs.build_type == 'customer' || github.event_name == 'push'
+        run: cd customer_app && flutter pub get && flutter build ios --debug --no-codesign
+
+      - name: Create admin IPA artifact
+        if: github.event.inputs.build_type == 'admin' || github.event_name == 'push'
+        run: |
+          cd admin_app
+          ipa_path=$(find build/ios/iphoneos -name "*.app" -type d | head -1)
+          if [ -n "$ipa_path" ]; then
+            mkdir -p ../artifacts
+            cp -R "$ipa_path" ../artifacts/Payload
+            cd ../artifacts
+            zip -rq admin.ipa Payload
+            rm -rf Payload
+          fi
+
+      - name: Create customer IPA artifact
+        if: github.event.inputs.build_type == 'customer' || github.event_name == 'push'
+        run: |
+          cd customer_app
+          ipa_path=$(find build/ios/iphoneos -name "*.app" -type d | head -1)
+          if [ -n "$ipa_path" ]; then
+            mkdir -p ../artifacts
+            cp -R "$ipa_path" ../artifacts/Payload
+            cd ../artifacts
+            zip -rq customer.ipa Payload
+            rm -rf Payload
+          fi
+
+      - name: Upload admin IPA
+        if: github.event.inputs.build_type == 'admin' || github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: admin-app-ios
+          path: apps/mobile_workspace/artifacts/*.ipa
+
+      - name: Upload customer IPA
+        if: github.event.inputs.build_type == 'customer' || github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: customer-app-ios
+          path: apps/mobile_workspace/artifacts/*.ipa

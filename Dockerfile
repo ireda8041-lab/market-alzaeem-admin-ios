@@ -1,41 +1,46 @@
-FROM node:22-alpine AS base
-RUN apk add --no-cache libc6-compat openssl
-ENV NEXT_TELEMETRY_DISABLED=1
+# ===== Builder Stage =====
+FROM node:20-alpine AS builder
 
-FROM base AS deps
 WORKDIR /app
-COPY apps/web/package*.json ./
-COPY apps/web/prisma ./prisma
-RUN npm ci && npm cache clean --force
 
-FROM base AS builder
-WORKDIR /app
-COPY --from=deps /app/node_modules ./node_modules
-COPY apps/web .
-RUN npx prisma generate && npm run build
+# Install dependencies
+COPY package.json ./package.json
+COPY apps/web/package.json ./apps/web/package.json
+COPY prisma ./prisma
 
-FROM base AS runner
+RUN npm ci --omit=dev && npm run db:generate
+
+# Copy source and build
+COPY . .
+RUN npm run build
+
+# ===== Production Stage =====
+FROM node:20-alpine AS runner
+
 WORKDIR /app
+
 ENV NODE_ENV=production
 ENV PORT=3000
 ENV HOSTNAME="0.0.0.0"
 
-RUN addgroup --system --gid 1001 nodejs && adduser --system --uid 1001 nextjs
+# Install production dependencies only
+COPY package.json ./package.json
+COPY apps/web/package.json ./apps/web/package.json
+RUN npm ci --omit=dev
 
-COPY --from=builder /app/public ./public
-COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
-COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+# Copy built application
+COPY --from=builder /app/apps/web/.next ./.next
+COPY --from=builder /app/apps/web/public ./public
+COPY --from=builder /app/apps/web/node_modules ./node_modules
 COPY --from=builder /app/prisma ./prisma
-COPY --from=deps /app/node_modules/.prisma ./node_modules/.prisma
-COPY --from=deps /app/node_modules/@prisma ./node_modules/@prisma
-COPY --from=deps /app/node_modules/sharp ./node_modules/sharp
+COPY --from=builder /app/lib ./lib
+COPY --from=builder /app/scripts ./scripts
 
-RUN mkdir -p ./public/uploads && chown -R nextjs:nodejs ./public/uploads
-
+# Non-root user
+RUN addgroup --system --gid 1001 nodejs && \
+    adduser --system --uid 1001 nextjs
 USER nextjs
+
 EXPOSE 3000
 
-HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
-  CMD wget --no-verbose --tries=1 --spider "http://localhost:3000/api/health" || exit 1
-
-CMD ["node", "server.js"]
+CMD ["npm", "run", "start"]

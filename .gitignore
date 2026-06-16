@@ -53,10 +53,8 @@ docker-compose.override.yml
 !apps/**/pubspec_overrides.yaml
 !apps/**/analysis_options.yaml
 !apps/**/melos.yaml
-skills/
-skywave/
-.stitch_admin_management_dashboard/
-stitch_admin_management_dashboard.zip
-ios-builder/
-.opencode/
-.kilo/
+/skills/
+/skywave/
+/.opencode/
+/.kilo/
+stitch_admin_management_dashboard/
