@@ -16,9 +16,7 @@ coverage/
 .DS_Store
 Thumbs.db
 
-# Flutter/Dart
-**/android/
-**/ios/
+# Flutter/Dart - ignore build artifacts only, not source
 **/.dart_tool/
 **/.flutter-plugins
 **/.flutter-plugins-dependencies
@@ -26,11 +24,15 @@ Thumbs.db
 **/*.g.dart
 **/*.freezed.dart
 **/*.mocks.dart
-.dart_tool/
-.packages
+**/.metadata
+**/.gradle/
+**/build/
+**/*.apk
+**/*.ipa
+**/*.app
+**/.packages
 .pub-cache/
 .pub/
-build/
 
 # Melos
 **/melos_tooling/
