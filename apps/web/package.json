@@ -41,7 +41,7 @@
         "dompurify": "^3.4.9",
         "firebase": "^10.14.0",
         "firebase-admin": "^13.10.0",
-        "ioredis": "^5.10.1",
+        "ioredis": "^5.11.1",
         "jose": "^6.2.3",
         "jsonwebtoken": "^9.0.3",
         "next": "16.2.6",
